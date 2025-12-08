@@ -1,0 +1,322 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #0077b6;
+  --primary-dark: #023e8a;
+  --secondary-color: #e0f7fa;
+  --accent-color: #90e0ef;
+  --light-bg: #f8f9fa;
+  --text-dark: #212529;
+  --text-light: #6c757d;
+  --white: #ffffff;
+  --border-color: #dee2e6;
+  --card-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  --card-shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.1);
+  --border-radius: 12px;
+  --transition: all 0.3s ease-in-out;
+  --font-serif: "Lora", "Georgia", serif;
+  --font-sans: "Inter", sans-serif;
+  --header-height: 70px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--text-dark);
+  line-height: 1.7;
+  font-family: var(--font-sans);
+}
+
+.body-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+#mood-quiz-page main {
+  padding: 3rem 0;
+}
+
+#mood-quiz-page .quiz-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+#mood-quiz-page .quiz-header h1 {
+  font-size: 2.8rem;
+  color: var(--primary-dark);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-serif);
+}
+#mood-quiz-page .quiz-header p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#mood-quiz-page #mood-quiz-form {
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+#mood-quiz-page #mood-quiz-form fieldset {
+  background-color: var(--white);
+  padding: 2.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+  margin-bottom: 3rem;
+}
+
+#mood-quiz-page #mood-quiz-form fieldset:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-5px);
+}
+
+#mood-quiz-page #mood-quiz-form legend {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+  font-family: var(--font-serif);
+}
+
+#mood-quiz-page .question-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+#mood-quiz-page .quiz-option-input {
+  display: none;
+}
+
+#mood-quiz-page .quiz-option-label {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+#mood-quiz-page .quiz-option-label:hover {
+  border-color: var(--accent-color);
+  transform: translateX(5px);
+}
+
+#mood-quiz-page .quiz-option-input:checked + .quiz-option-label {
+  border-color: var(--primary-color);
+  background-color: var(--secondary-color);
+  box-shadow: 0 2px 10px rgba(0, 119, 182, 0.1);
+}
+
+#mood-quiz-page .quiz-option-label svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-right: 1.5rem;
+  color: var(--primary-color);
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+#mood-quiz-page .quiz-option-label h3 {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+#mood-quiz-page .quiz-option-label p {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+#mood-quiz-page .quiz-submit-section {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+#mood-quiz-page #quiz-submit-button {
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 1rem 3rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 15px rgba(0, 119, 182, 0.2);
+}
+#mood-quiz-page #quiz-submit-button:hover {
+  background-color: var(--primary-dark);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 119, 182, 0.3);
+}
+
+#mood-quiz-page #quiz-error-message {
+  color: #e63946;
+  margin-top: 1rem;
+  height: 1.5rem;
+  font-weight: 500;
+}
+
+#mood-quiz-page #hotel-results-section {
+  padding-top: 4rem;
+  border-top: 1px solid var(--border-color);
+  margin-top: 4rem;
+}
+
+#mood-quiz-page #hotel-results-section.hidden {
+  display: none;
+}
+
+#mood-quiz-page .hotel-results-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#mood-quiz-page .hotel-results-header h2 {
+  font-size: 2.25rem;
+  color: var(--primary-dark);
+  font-family: var(--font-serif);
+}
+
+#mood-quiz-page #hotel-results-subtitle {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+  color: var(--text-light);
+}
+
+#mood-quiz-page #hotel-recommendation-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+#mood-quiz-page .hotel-recommendation-card {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+}
+
+#mood-quiz-page .hotel-recommendation-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+#mood-quiz-page .hotel-recommendation-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#mood-quiz-page .hotel-card-details {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+#mood-quiz-page .hotel-card-details h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  font-family: var(--font-serif);
+}
+
+#mood-quiz-page .hotel-card-reason {
+  font-size: 0.875rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+#mood-quiz-page .hotel-card-description {
+  color: var(--text-light);
+  flex-grow: 1;
+  font-size: 0.95rem;
+}
+
+#mood-quiz-page .hotel-card-actions {
+  margin-top: 1.5rem;
+}
+
+#mood-quiz-page .hotel-card-book-button {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: var(--primary-color);
+  color: var(--white);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+#mood-quiz-page .hotel-card-book-button:hover {
+  background-color: var(--primary-dark);
+}
+
+@media (max-width: 1024px) {
+  .desktop-menu {
+    display: none;
+  }
+  .mobile-nav {
+    display: block;
+  }
+  #mood-quiz-page #hotel-recommendation-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .body-container {
+    width: 95%;
+    padding: 0 15px;
+  }
+  #mood-quiz-page .question-options-grid {
+    grid-template-columns: 1fr;
+  }
+  #mood-quiz-page #hotel-recommendation-list {
+    grid-template-columns: 1fr;
+  }
+  #mood-quiz-page .quiz-header h1 {
+    font-size: 2.2rem;
+  }
+  #mood-quiz-page .hotel-results-header h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #mood-quiz-page #mood-quiz-form fieldset {
+    padding: 1.5rem;
+  }
+  #mood-quiz-page .quiz-option-label {
+    padding: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  #mood-quiz-page .quiz-option-label svg {
+    margin-right: 0;
+    margin-bottom: 0.75rem;
+  }
+}

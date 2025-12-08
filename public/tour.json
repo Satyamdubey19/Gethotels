@@ -1,0 +1,601 @@
+{
+  "holidayPackages": {
+    "packages": [
+      {
+        "id": "item5",
+        "slug": "mumbai-lonavala-getaway",
+        "name": "Mumbai",
+        "imgSrc": "/assets/img/mumbai.png",
+        "alt": "The Gateway of India in Mumbai",
+        "details": {
+          "meta": {
+            "title": "Mumbai & Lonavala Tour | City and Hills | Gethotels",
+            "description": "Explore the energy of Mumbai and the beauty of Lonavala with our 6 days, 5 nights tour. See the Gateway of India, Elephanta Caves, and relax in the hills."
+          },
+          "title": "Mumbai & Lonavala Getaway",
+          "duration": "6 Days / 5 Nights",
+          "price": {
+            "amount": 28000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/mumbai.png",
+          "overview": "Experience the best of both worlds with this tour combining the vibrant, fast-paced metropolis of Mumbai with the serene, green hills of Lonavala. From Bollywood glamour to tranquil viewpoints, this package offers a diverse experience.",
+          "travel_style": [
+            "City Life",
+            "Hill Station",
+            "Leisure"
+          ],
+          "best_time_to_visit": "October to April",
+          "key_attractions": [
+            "Gateway of India",
+            "Elephanta Caves (UNESCO Site)",
+            "Marine Drive",
+            "Lonavala Viewpoints",
+            "Karla Caves"
+          ],
+          "accommodation_type": "4-Star City & Hillside Hotels",
+          "cuisine_highlights": "Enjoy Mumbai's street food like Vada Pav and Pav Bhaji, and Lonavala's famous Chikki (sweet brittle).",
+          "what_to_pack": [
+            "Light clothing for Mumbai",
+            "A light jacket for Lonavala",
+            "Comfortable walking shoes",
+            "Sunscreen"
+          ],
+          "inclusions": [
+            "5 nights accommodation with daily breakfast",
+            "Guided city tour of Mumbai",
+            "Elephanta Caves excursion by ferry",
+            "All transfers and sightseeing in a private AC vehicle",
+            "Full day Lonavala & Khandala sightseeing"
+          ],
+          "exclusions": [
+            "Airfare",
+            "Lunches and dinners",
+            "Monument and cave entrance fees",
+            "Personal expenses"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Arrival in Mumbai",
+              "description": "Welcome to Mumbai! Transfer to your hotel and spend the evening at leisure, perhaps taking a stroll along the iconic Marine Drive to see the 'Queen's Necklace' light up."
+            },
+            {
+              "day": 2,
+              "title": "Historic South Mumbai Tour",
+              "description": "Discover the architectural marvels of South Mumbai, including the Gateway of India, Chhatrapati Shivaji Maharaj Terminus, and Mani Bhavan (Gandhi's former residence)."
+            },
+            {
+              "day": 3,
+              "title": "Elephanta Caves Excursion",
+              "description": "Take a scenic ferry ride to the historic Elephanta Island. Explore the magnificent rock-cut temples dedicated to Lord Shiva, a UNESCO World Heritage Site."
+            },
+            {
+              "day": 4,
+              "title": "Drive to Lonavala & Relax",
+              "description": "After breakfast, enjoy a scenic drive to the hill station of Lonavala. Check into your hotel and enjoy the pleasant weather. Evening is free to explore the local market."
+            },
+            {
+              "day": 5,
+              "title": "Lonavala Sightseeing",
+              "description": "Explore the stunning viewpoints of Lonavala and Khandala, including Tiger Point and Duke's Nose. Also visit the ancient rock-cut Karla Caves and Bhaja Caves."
+            },
+            {
+              "day": 6,
+              "title": "Return and Departure",
+              "description": "After breakfast, drive back to Mumbai and transfer to the airport for your onward journey."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item2",
+        "slug": "varanasi-spiritual-circuit",
+        "name": "Varanasi",
+        "imgSrc": "/assets/img/banarasGhat.png",
+        "alt": "Boats on the Ganges River in Varanasi",
+        "details": {
+          "meta": {
+            "title": "Varanasi, Prayagraj & Ayodhya Tour | Gethotels",
+            "description": "Embark on a 7 days, 6 nights spiritual circuit covering the holy cities of Varanasi, Prayagraj (Allahabad), and Ayodhya."
+          },
+          "title": "The Spiritual Circuit",
+          "duration": "7 Days / 6 Nights",
+          "price": {
+            "amount": 35000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/banarasGhat.png",
+          "overview": "A profound journey through the spiritual heartland of India. This tour covers the holy trinity of Hindu pilgrimage sites: Varanasi, Prayagraj, and Ayodhya. Witness ancient rituals, take holy dips, and immerse yourself in timeless devotion.",
+          "travel_style": [
+            "Spiritual",
+            "Cultural",
+            "History"
+          ],
+          "best_time_to_visit": "October to March",
+          "key_attractions": [
+            "Ganges River Ghats & Aarti",
+            "Kashi Vishwanath Temple",
+            "Triveni Sangam in Prayagraj",
+            "Ram Janmabhoomi in Ayodhya",
+            "Sarnath"
+          ],
+          "accommodation_type": "4-Star Hotels",
+          "cuisine_highlights": "Savor local vegetarian delicacies like Kachori Sabzi in Varanasi and Tehri in Ayodhya.",
+          "what_to_pack": [
+            "Modest and comfortable clothing",
+            "Head covering for temples",
+            "An open mind and respectful attitude"
+          ],
+          "inclusions": [
+            "6 nights accommodation with breakfast",
+            "All transfers and sightseeing by private AC vehicle",
+            "Private boat rides in Varanasi",
+            "Local guide services"
+          ],
+          "exclusions": [
+            "Airfare/Train fare",
+            "Lunches and dinners",
+            "Temple donations",
+            "Special pooja charges"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Arrival in Varanasi",
+              "description": "Arrive in Varanasi, the spiritual capital of India. Check into your hotel. In the evening, witness the spectacular Ganga Aarti at Dashashwamedh Ghat from a boat."
+            },
+            {
+              "day": 2,
+              "title": "Varanasi Sightseeing & Sarnath",
+              "description": "Begin with a sunrise boat ride on the Ganges. Later, visit the Kashi Vishwanath Temple and other important temples. In the afternoon, visit Sarnath, where Buddha gave his first sermon."
+            },
+            {
+              "day": 3,
+              "title": "Drive to Prayagraj (Allahabad)",
+              "description": "After breakfast, drive to Prayagraj. Check into your hotel. Visit the Triveni Sangam, the sacred confluence of the Ganga, Yamuna, and Saraswati rivers."
+            },
+            {
+              "day": 4,
+              "title": "Prayagraj to Ayodhya",
+              "description": "Visit other sites in Prayagraj like Anand Bhavan. Later, drive to Ayodhya, the birthplace of Lord Rama. Check into your hotel."
+            },
+            {
+              "day": 5,
+              "title": "Ayodhya Sightseeing",
+              "description": "Explore the sacred sites of Ayodhya, including the Ram Janmabhoomi temple, Hanuman Garhi, and Kanak Bhawan. Experience the deep spiritual energy of the city."
+            },
+            {
+              "day": 6,
+              "title": "Return to Varanasi",
+              "description": "Drive back to Varanasi. The rest of the day is free for you to explore the local markets for silk sarees or revisit the ghats."
+            },
+            {
+              "day": 7,
+              "title": "Departure from Varanasi",
+              "description": "After a final breakfast, transfer to the airport for your onward journey."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item3",
+        "slug": "tamil-nadu-temple-tour",
+        "name": "Chennai",
+        "imgSrc": "/assets/img/Chennai.png",
+        "alt": "Kapaleeshwarar Temple in Chennai",
+        "details": {
+          "meta": {
+            "title": "Tamil Nadu Heritage Tour | Chennai & Pondicherry | Gethotels",
+            "description": "An 8 days, 7 nights journey through the cultural heart of Tamil Nadu, covering Chennai, Mahabalipuram, and the French quarters of Pondicherry."
+          },
+          "title": "Tamil Nadu Heritage Tour",
+          "duration": "8 Days / 7 Nights",
+          "price": {
+            "amount": 42000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/Chennai.png",
+          "overview": "Embark on a cultural odyssey through Tamil Nadu. This tour starts in the bustling metropolis of Chennai, moves to the ancient rock-cut marvels of Mahabalipuram, and culminates in the charming French colonial town of Pondicherry.",
+          "travel_style": [
+            "Cultural",
+            "History",
+            "Coastal"
+          ],
+          "best_time_to_visit": "October to February",
+          "key_attractions": [
+            "Marina Beach",
+            "Kapaleeshwarar Temple",
+            "Mahabalipuram (UNESCO Site)",
+            "Pondicherry's French Quarter",
+            "Auroville"
+          ],
+          "accommodation_type": "4-Star City Hotels & Beach Resorts",
+          "cuisine_highlights": "Enjoy Chettinad cuisine, French pastries in Pondicherry, and fresh seafood along the coast.",
+          "what_to_pack": [
+            "Light cotton clothing",
+            "Sun hat and sunglasses",
+            "Modest attire for temples",
+            "Comfortable sandals"
+          ],
+          "inclusions": [
+            "7 nights accommodation with breakfast",
+            "All transfers and sightseeing in a private AC vehicle",
+            "Local guides in Chennai and Mahabalipuram"
+          ],
+          "exclusions": [
+            "Airfare",
+            "Monument entry fees",
+            "Lunches and dinners",
+            "Camera fees"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Arrival in Chennai",
+              "description": "Arrive in Chennai and transfer to your hotel. Settle in and relax."
+            },
+            {
+              "day": 2,
+              "title": "Chennai City Exploration",
+              "description": "Tour Chennai city, visiting Fort St. George, the Government Museum, and the magnificent Kapaleeshwarar Temple. In the evening, unwind at Marina Beach."
+            },
+            {
+              "day": 3,
+              "title": "Drive to Mahabalipuram",
+              "description": "Drive along the scenic East Coast Road to Mahabalipuram. Check into your beachside resort. Later, explore the famous Shore Temple as it gets lit up in the evening."
+            },
+            {
+              "day": 4,
+              "title": "Mahabalipuram Sightseeing",
+              "description": "Explore the UNESCO World Heritage sites of Mahabalipuram, including the Five Rathas, Arjuna's Penance, and Krishna's Butterball."
+            },
+            {
+              "day": 5,
+              "title": "Drive to Pondicherry",
+              "description": "Proceed to the charming union territory of Pondicherry. Check in and spend the evening strolling through the quaint streets of the French Quarter (White Town)."
+            },
+            {
+              "day": 6,
+              "title": "Pondicherry & Auroville",
+              "description": "Visit the Sri Aurobindo Ashram and the experimental township of Auroville to see the Matrimandir. Enjoy the unique blend of French and Tamil culture."
+            },
+            {
+              "day": 7,
+              "title": "Leisure in Pondicherry",
+              "description": "A day at leisure to explore Pondicherry's boutiques, cafes, and serene promenade beach on your own."
+            },
+            {
+              "day": 8,
+              "title": "Departure from Chennai",
+              "description": "After breakfast, drive back to Chennai airport for your departure."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item6",
+        "slug": "himalayan-expedition-shimla-manali",
+        "name": "Shimla",
+        "imgSrc": "/assets/img/Shimla.png",
+        "alt": "A scenic view of Shimla",
+        "details": {
+          "meta": {
+            "title": "Shimla & Manali Tour | Himalayan Expedition | Gethotels",
+            "description": "A 9 days, 8 nights expedition through the best of Himachal, covering the colonial charm of Shimla and the adventurous landscapes of Manali."
+          },
+          "title": "Himalayan Expedition: Shimla & Manali",
+          "duration": "9 Days / 8 Nights",
+          "price": {
+            "amount": 48000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/Shimla.png",
+          "overview": "Embark on a classic Himalayan journey through two of Himachal's most iconic destinations. Start with the colonial elegance of Shimla and then travel through scenic valleys to the adventurous hub of Manali, nestled by the Beas River.",
+          "travel_style": [
+            "Hill Station",
+            "Adventure",
+            "Honeymoon"
+          ],
+          "best_time_to_visit": "April to July & October to December",
+          "key_attractions": [
+            "Shimla's Mall Road",
+            "Kufri",
+            "Hadimba Temple in Manali",
+            "Solang Valley",
+            "Rohtang Pass (subject to availability)"
+          ],
+          "accommodation_type": "Deluxe Hotels and Resorts",
+          "cuisine_highlights": "Enjoy Himachali Dhaam, river trout in Manali, and cozy cafe-hopping in both towns.",
+          "what_to_pack": [
+            "Layered warm clothing",
+            "Sturdy walking shoes",
+            "Sun protection",
+            "Motion sickness medication for mountain roads"
+          ],
+          "inclusions": [
+            "8 nights accommodation with breakfast and dinner",
+            "All transfers and sightseeing by private vehicle (Chandigarh to Chandigarh)",
+            "Excursions to Kufri and Solang Valley"
+          ],
+          "exclusions": [
+            "Airfare/Train fare to Chandigarh",
+            "Lunches",
+            "Rohtang Pass permit and vehicle cost",
+            "Adventure sports fees"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Arrive Chandigarh, Drive to Shimla",
+              "description": "Arrive at Chandigarh airport/station and begin your scenic uphill drive to Shimla. Check into your hotel and relax."
+            },
+            {
+              "day": 2,
+              "title": "Shimla & Kufri Excursion",
+              "description": "Explore the winter sports capital, Kufri. Later in the evening, explore The Mall Road, The Ridge, and Christ Church in Shimla."
+            },
+            {
+              "day": 3,
+              "title": "Shimla Leisure Day",
+              "description": "A day at leisure in Shimla. You can explore more of the town on foot, visit the Indian Institute of Advanced Study, or simply relax and enjoy the mountain views."
+            },
+            {
+              "day": 4,
+              "title": "Scenic Drive from Shimla to Manali",
+              "description": "Embark on a breathtaking long drive from Shimla to Manali, passing through Kullu Valley. Check into your hotel in Manali."
+            },
+            {
+              "day": 5,
+              "title": "Manali Local Sightseeing",
+              "description": "Visit the ancient Hadimba Devi Temple, Manu Temple, the Vashisht Hot Springs, and explore the charming lanes of Old Manali."
+            },
+            {
+              "day": 6,
+              "title": "Solang Valley Adventure",
+              "description": "Drive to the spectacular Solang Valley, a hub for adventure sports like paragliding, zorbing, and skiing (in winter). Enjoy the stunning landscape."
+            },
+            {
+              "day": 7,
+              "title": "Rohtang Pass / Atal Tunnel",
+              "description": "A full day excursion to visit Rohtang Pass (subject to permit and weather conditions) or the newly built Atal Tunnel, offering access to Lahaul Valley."
+            },
+            {
+              "day": 8,
+              "title": "Drive from Manali to Chandigarh",
+              "description": "After breakfast, begin your return journey, driving back from Manali to Chandigarh. Check into your hotel for an overnight stay."
+            },
+            {
+              "day": 9,
+              "title": "Departure from Chandigarh",
+              "description": "After breakfast, transfer to Chandigarh airport/station for your journey home."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item4",
+        "slug": "kerala-grand-tour",
+        "name": "Munnar",
+        "imgSrc": "img/Munnar.png",
+        "alt": "Tea plantations in Munnar, Kerala",
+        "details": {
+          "meta": {
+            "title": "Kerala Grand Tour | Munnar, Thekkady, Alleppey | Gethotels",
+            "description": "A 10 days, 9 nights complete Kerala experience, from the tea gardens of Munnar and wildlife of Thekkady to the serene backwaters of Alleppey."
+          },
+          "title": "Kerala Grand Tour",
+          "duration": "10 Days / 9 Nights",
+          "price": {
+            "amount": 55000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/Munnar.png",
+          "overview": "Discover why Kerala is called 'God's Own Country' on this grand tour. Journey through mist-laden tea plantations in Munnar, spot wildlife in Thekkady's Periyar National Park, and float along the tranquil backwaters of Alleppey in a traditional houseboat.",
+          "travel_style": [
+            "Nature",
+            "Relaxation",
+            "Wildlife",
+            "Honeymoon"
+          ],
+          "best_time_to_visit": "September to March",
+          "key_attractions": [
+            "Munnar Tea Estates",
+            "Periyar Wildlife Sanctuary",
+            "Alleppey Houseboat Cruise",
+            "Fort Kochi"
+          ],
+          "accommodation_type": "Resorts, Treehouses, and Private Houseboat",
+          "cuisine_highlights": "Kerala Sadya, fresh seafood, Appam with stew, and delicious coconut-based curries.",
+          "what_to_pack": [
+            "Light cottons",
+            "Rain gear (if applicable)",
+            "Mosquito repellent",
+            "Binoculars"
+          ],
+          "inclusions": [
+            "9 nights accommodation (including 1 night on a private houseboat)",
+            "Daily breakfast (all meals on houseboat)",
+            "All transfers and sightseeing by private AC car",
+            "Boating on Periyar Lake"
+          ],
+          "exclusions": [
+            "Airfare/Train fare to Cochin",
+            "National park entrance fees",
+            "Kathakali show tickets",
+            "Lunches and dinners (except on houseboat)"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Arrival in Cochin, Drive to Munnar",
+              "description": "Arrive in Cochin and drive to the beautiful hill station of Munnar. Check in and acclimatize to the cool mountain air."
+            },
+            {
+              "day": 2,
+              "title": "Munnar Tea Plantations",
+              "description": "Explore the lush green tea gardens of Munnar. Visit a tea factory to see the processing, and the Tata Tea Museum."
+            },
+            {
+              "day": 3,
+              "title": "Munnar Sightseeing",
+              "description": "Visit Eravikulam National Park and Mattupetty Dam. Enjoy the stunning scenery and tranquility of the region."
+            },
+            {
+              "day": 4,
+              "title": "Drive to Thekkady (Periyar)",
+              "description": "After breakfast, drive to Thekkady. In the afternoon, take a guided tour of a spice plantation and learn about various Indian spices."
+            },
+            {
+              "day": 5,
+              "title": "Wildlife at Periyar",
+              "description": "Enjoy an early morning boat ride on Periyar Lake to spot wildlife like elephants, bison, and various birds. The evening is free to watch a traditional Kathakali performance."
+            },
+            {
+              "day": 6,
+              "title": "Drive to Alleppey (Backwaters)",
+              "description": "Proceed to Alleppey, the heart of the Kerala backwaters. Board your private houseboat by noon and begin your enchanting journey."
+            },
+            {
+              "day": 7,
+              "title": "Houseboat Cruise",
+              "description": "Spend the entire day cruising through the narrow canals and vast lakes of the backwaters. Enjoy freshly cooked meals on board and witness rural Kerala life. Overnight on the houseboat."
+            },
+            {
+              "day": 8,
+              "title": "Disembark and Drive to Cochin",
+              "description": "After breakfast on the houseboat, disembark and drive to the historic port city of Cochin. Check into your hotel."
+            },
+            {
+              "day": 9,
+              "title": "Cochin Sightseeing",
+              "description": "Explore the charming area of Fort Kochi, see the iconic Chinese Fishing Nets, visit St. Francis Church, and the Dutch Palace in Mattancherry."
+            },
+            {
+              "day": 10,
+              "title": "Departure from Cochin",
+              "description": "After breakfast, transfer to Cochin airport for your flight back home."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item1",
+        "slug": "uttarakhand-explorer-nainital-corbett",
+        "name": "Nainital",
+        "imgSrc": "/assets/img/nanital1.png",
+        "alt": "Boating on Naini Lake in Nainital",
+        "details": {
+          "meta": {
+            "title": "Uttarakhand Explorer | Nainital, Kausani & Corbett | Gethotels",
+            "description": "An 11 days, 10 nights immersive tour of Uttarakhand's treasures, from the lakes of Nainital to the Himalayan views of Kausani and the wilderness of Corbett National Park."
+          },
+          "title": "Uttarakhand Explorer",
+          "duration": "11 Days / 10 Nights",
+          "price": {
+            "amount": 62000,
+            "currency": "₹",
+            "note": "per person on twin sharing"
+          },
+          "bannerImage": "img/nanital1.png",
+          "overview": "Embark on an extensive journey through the Devbhumi (Land of the Gods), Uttarakhand. This tour covers the serene lakes of Nainital, the majestic Himalayan panoramas from Kausani, and the thrilling wildlife safaris in the famous Corbett National Park.",
+          "travel_style": [
+            "Nature",
+            "Wildlife",
+            "Hill Station",
+            "Family"
+          ],
+          "best_time_to_visit": "October to June (avoiding monsoon)",
+          "key_attractions": [
+            "Naini Lake",
+            "Kausani's Himalayan Views",
+            "Jeep Safari in Corbett National Park",
+            "Bhimtal"
+          ],
+          "accommodation_type": "Hotels, Hill Resorts, and Jungle Lodges",
+          "cuisine_highlights": "Enjoy Kumaoni cuisine like Bhatt ki Churkani and Aloo ke Gutke. Relish fresh catches near Corbett.",
+          "what_to_pack": [
+            "A mix of light and warm clothing",
+            "Binoculars and a good camera",
+            "Sturdy shoes",
+            "Insect repellent"
+          ],
+          "inclusions": [
+            "10 nights accommodation with breakfast and dinner",
+            "Boating in Naini Lake",
+            "Two jeep safaris in Corbett National Park",
+            "All transfers and sightseeing by private vehicle"
+          ],
+          "exclusions": [
+            "Airfare/Train fare to Delhi/Kathgodam",
+            "Lunches",
+            "National park entrance fees",
+            "Any personal expenses"
+          ],
+          "itinerary": [
+            {
+              "day": 1,
+              "title": "Delhi to Nainital",
+              "description": "Arrive in Delhi and drive to the beautiful hill station of Nainital. Check into your hotel and enjoy the evening at leisure."
+            },
+            {
+              "day": 2,
+              "title": "Nainital Lake Tour",
+              "description": "Explore the various lakes around Nainital, including Bhimtal, Sattal, and Naukuchiatal. Enjoy boating and the serene environment."
+            },
+            {
+              "day": 3,
+              "title": "Nainital Local Sightseeing",
+              "description": "Visit local attractions like Snow View Point (via cable car), Tiffin Top, and the Naina Devi Temple. Stroll on the Mall Road in the evening."
+            },
+            {
+              "day": 4,
+              "title": "Drive to Kausani",
+              "description": "Proceed to the picturesque hill station of Kausani, famous for its stunning 300 km-wide panoramic view of Himalayan peaks like Trisul and Nanda Devi."
+            },
+            {
+              "day": 5,
+              "title": "Kausani Sightseeing",
+              "description": "Wake up to a glorious Himalayan sunrise. Visit the Anashakti Ashram (where Mahatma Gandhi stayed) and a local tea estate."
+            },
+            {
+              "day": 6,
+              "title": "Drive to Corbett National Park",
+              "description": "Drive from the hills down to the plains and into the wilderness of Corbett National Park, India's oldest national park. Check into your jungle lodge."
+            },
+            {
+              "day": 7,
+              "title": "Corbett - Morning Safari",
+              "description": "Embark on an early morning jeep safari into the Bijrani or Jhirna zone of Corbett to spot wildlife, including the majestic Royal Bengal Tiger."
+            },
+            {
+              "day": 8,
+              "title": "Corbett - Evening Safari",
+              "description": "After a relaxing day, head out for an evening jeep safari in a different zone of the park, increasing your chances of wildlife sightings."
+            },
+            {
+              "day": 9,
+              "title": "Drive to Haridwar",
+              "description": "After breakfast, drive to the holy city of Haridwar. Check into your hotel. In the evening, witness the mesmerizing Ganga Aarti at Har Ki Pauri."
+            },
+            {
+              "day": 10,
+              "title": "Rishikesh Excursion",
+              "description": "Take a day trip to the yoga capital of the world, Rishikesh. Visit the Laxman Jhula and Ram Jhula suspension bridges and explore the various ashrams."
+            },
+            {
+              "day": 11,
+              "title": "Drive to Delhi for Departure",
+              "description": "After a final breakfast, drive back to Delhi for your onward journey, concluding your grand Uttarakhand tour."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

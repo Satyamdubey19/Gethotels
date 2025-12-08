@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "imageUrl": "/assets/img/AnupTrip.png",
+    "tripInfo": "#Kashmir, Trip by Anup",
+    "description": "Glide peacefully across Dal Lake on a Shikara and unwind in the unique charm of a traditional houseboat. This soulful retreat is a perfect immersion into Kashmir's tranquil beauty and timeless culture.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 2,
+    "imageUrl": "/assets/img/Akashtrip.png",
+    "tripInfo": "#Darjeeling, Trip by Akash",
+    "description": "Witness a breathtaking sunrise over the majestic Kanchenjunga and ride the historic toy train through verdant, rolling hills. This charming Himalayan escape is a perfect blend of stunning vistas, colonial-era grace, and the aroma of world-famous tea gardens.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 3,
+    "imageUrl": "/assets/img/satyamtrip.png",
+    "tripInfo": "#Banaras, Trip by Satyam",
+    "description": "Witness the mesmerizing evening Ganga Aarti and greet the dawn with a boat ride along the sacred, historic ghats. This journey is a profound immersion into the spiritual heart of India, a vibrant tapestry where life and ancient traditions flow together.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 4,
+    "imageUrl": "/assets/img/riyatrip.png",
+    "tripInfo": "#Mussoorie, Trip by Riya",
+    "description": "Discover the charm of the 'Queen of the Hills,' from breathtaking panoramas of the Doon Valley to lively strolls along the historic Mall Road. This classic mountain getaway offers a perfect blend of colonial nostalgia and refreshing natural beauty.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 5,
+    "imageUrl": "/assets/img/sidhant.png",
+    "tripInfo": "#Ootty, Trip by Sidhant",
+    "description": "A trip to Ooty, the 'Queen of the Hill Stations,' offers breathtaking views of the Nilgiri Hills and sprawling tea estates. You can enjoy the cool climate, explore colonial architecture, and take a ride on the historic Nilgiri Mountain Railway.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 6,
+    "imageUrl": "/assets/img/satyamtrip.png",
+    "tripInfo": "#Goa, Trip by Priya",
+    "description": "From vibrant beach parties to serene sunsets and historic Portuguese churches, Goa offers a perfect blend of relaxation and excitement. A paradise for beach lovers and culture enthusiasts alike.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 7,
+    "imageUrl": "/img/AnupTrip.png",
+    "tripInfo": "#Jaipur, Trip by Rohan",
+    "description": "Explore the majestic Amber Fort, marvel at the intricate Hawa Mahal, and immerse yourself in the royal heritage of the Pink City. Every corner tells a story of valor and architectural brilliance.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 8,
+    "imageUrl": "/assets/img/riyatrip.png",
+    "tripInfo": "#Kerala, Trip by Anjali",
+    "description": "Drift through the tranquil backwaters on a traditional houseboat and experience the lush, serene landscapes of 'God's Own Country.' A truly rejuvenating experience for the mind and soul.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 9,
+    "imageUrl": "/assets/img/satyamtrip.png",
+    "tripInfo": "#Agra, Trip by Sameer",
+    "description": "Behold the timeless beauty of the Taj Mahal at sunrise, a breathtaking monument of love that captures the heart of every visitor. A testament to eternal romance and exquisite craftsmanship.",
+    "likes": 1,
+    "comments": []
+  },
+  {
+    "id": 10,
+    "imageUrl": "/assets/img/sidhant.png",
+    "tripInfo": "#Rishikesh, Trip by Meera",
+    "description": "Find your inner peace in the yoga capital of the world, witness the sacred Ganga Aarti, and feel the thrill of white-water rafting on the Ganges. The perfect blend of spirituality and adventure.",
+    "likes": 1,
+    "comments": []
+  }
+]

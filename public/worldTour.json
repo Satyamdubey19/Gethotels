@@ -1,0 +1,534 @@
+{
+  "worldTours": [
+    {
+      "id": "tour1",
+      "destination": "Parisian Dream",
+      "location": "Paris, France",
+      "fullDescription": "Immerse yourself in the city of lights. This tour covers the most famous landmarks, from the majestic Eiffel Tower to the historic halls of the Louvre. Enjoy world-class cuisine, charming cobblestone streets, and the unforgettable Parisian atmosphere.",
+      "details": {
+        "duration": "7 Days",
+        "price": "180000"
+      },
+      "galleryImages": [
+        {
+          "src": "/assets/img/Louvre Museum.png",
+          "alt": "Louvre Museum"
+        },
+        {
+          "src": "/assets/img/Seine River Cruise.png",
+          "alt": "Seine River Cruise"
+        },
+        {
+          "src": "/assets/img/Montmartre streets.png",
+          "alt": "Montmartre streets"
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival in Paris",
+          "description": "Arrive at Charles de Gaulle Airport and transfer to your hotel. Evening at leisure to explore the local neighborhood."
+        },
+        {
+          "day": "Day 2",
+          "title": "Eiffel Tower & Seine Cruise",
+          "description": "Ascend the Eiffel Tower for panoramic city views. In the evening, enjoy a romantic dinner cruise on the Seine River."
+        },
+        {
+          "day": "Day 3",
+          "title": "Art & History",
+          "description": "Spend the day at the Louvre Museum to see masterpieces like the Mona Lisa, followed by a visit to the Notre-Dame Cathedral."
+        }
+      ],
+      "placesToVisit": [
+        {
+          "name": "Eiffel Tower",
+          "image": "/assets/img/eiffel Tower.png",
+          "description": "The iconic symbol of Paris, offering breathtaking views from its summit."
+        },
+        {
+          "name": "Louvre Museum",
+          "image": "/assets/img/Louvre Museum1.png",
+          "description": "Home to thousands of works of art, including the Mona Lisa and Venus de Milo."
+        },
+        {
+          "name": "Notre-Dame Cathedral",
+          "image": "/assets/img/Notre-Dame Cathedral.png",
+          "description": "A masterpiece of French Gothic architecture with a rich and storied history."
+        }
+      ],
+      "activities": [
+        {
+          "name": "Bateaux-Mouches Cruise",
+          "image": "/assets/img/Bateaux-Mouches Cruise1.png",
+          "description": "See the landmarks of Paris from a unique perspective on a relaxing river cruise."
+        },
+        {
+          "name": "Montmartre Art Walk",
+          "image": "/assets/img/Montmartre Art Walk.png",
+          "description": "Explore the charming, cobbled streets of Montmartre, the historic artist quarter."
+        },
+        {
+          "name": "French Cooking Class",
+          "image": "/assets/img/French Cooking Class.png",
+          "description": "Learn the secrets of French cuisine from a professional chef in a hands-on class."
+        }
+      ],
+      "includedStay": {
+        "name": "Hôtel Regina Louvre",
+        "image": "/assets/img/Hôtel Regina Louvre.png",
+        "description": "Your stay is arranged at this elegant hotel opposite the Tuileries Garden, offering a blend of historical charm and modern luxury. It's the perfect base to explore the city's main attractions.",
+        "amenities": [
+          "Free WiFi",
+          "On-site Restaurant",
+          "Fitness Center",
+          "Spa"
+        ]
+      },
+      "foodAndRestaurants": {
+        "localCuisine": [
+          {
+            "name": "Croissant",
+            "description": "A buttery, flaky, viennoiserie pastry, perfect for breakfast."
+          },
+          {
+            "name": "Coq au Vin",
+            "description": "A classic French stew of chicken braised with wine, lardons, mushrooms, and garlic."
+          },
+          {
+            "name": "Macarons",
+            "description": "A sweet meringue-based confection with a creamy filling, available in many flavors."
+          }
+        ],
+        "recommendedRestaurants": [
+          {
+            "name": "Le Bouillon Chartier",
+            "specialty": "Traditional French dining in a historic hall."
+          },
+          {
+            "name": "L'Ambroisie",
+            "specialty": "An exquisite fine dining experience with three Michelin stars."
+          },
+          {
+            "name": "Breizh Café",
+            "specialty": "Famous for its authentic Breton crepes, both sweet and savory."
+          }
+        ]
+      },
+      "recommendedHotels": [
+        {
+          "name": "Hotel Le Bristol",
+          "image": "/assets/img/Hotel Le Bristol.png",
+          "rating": 5
+        },
+        {
+          "name": "The Ritz Paris",
+          "image": "/assets/img/The Ritz Paris.png",
+          "rating": 5
+        },
+        {
+          "name": "Hôtel de Crillon",
+          "image": "/assets/img/Hôtel de Crillon.png",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "id": "tour2",
+      "destination": "Tokyo Neon & Nature",
+      "location": "Tokyo, Japan",
+      "fullDescription": "From the bustling energy of Shibuya Crossing to the tranquil gardens of the Imperial Palace, this tour offers a perfect blend of modern excitement and ancient tradition. Savor authentic sushi, explore high-tech districts, and find peace in historic temples.",
+      "details": {
+        "duration": "8 Days",
+        "price": "220000"
+      },
+      "galleryImages": [
+        {
+          "src": "/assets/img/tokyo-gallery-1.jpg",
+          "alt": "Senso-ji Temple"
+        },
+        {
+          "src": "/assets/img/tokyo-gallery-2.jpg",
+          "alt": "Shinjuku Gyoen National Garden"
+        },
+        {
+          "src": "/assets/img/tokyo-gallery-3.jpg",
+          "alt": "Tokyo Tower at night"
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival in Tokyo",
+          "description": "Arrive at Narita International Airport and take the express train to your hotel in Shinjuku."
+        },
+        {
+          "day": "Day 2",
+          "title": "Modern Metropolis",
+          "description": "Visit the famous Shibuya Crossing, explore the trendy Harajuku district, and ascend the Tokyo Skytree."
+        },
+        {
+          "day": "Day 3",
+          "title": "Tradition and Culture",
+          "description": "Explore the historic Asakusa district, visit the Senso-ji Temple, and enjoy a traditional tea ceremony."
+        }
+      ],
+      "placesToVisit": [
+        {
+          "name": "Shibuya Crossing",
+          "image": "/assets/img/visit-shibuya.jpg",
+          "description": "The world's busiest intersection, an iconic symbol of modern Tokyo's energy."
+        },
+        {
+          "name": "Senso-ji Temple",
+          "image": "/assets/img/visit-sensoji.jpg",
+          "description": "Tokyo's oldest temple, offering a glimpse into the city's rich spiritual history."
+        },
+        {
+          "name": "Meiji Jingu Shrine",
+          "image": "/assets/img/visit-meiji.jpg",
+          "description": "A peaceful oasis dedicated to Emperor Meiji and Empress Shoken."
+        }
+      ],
+      "activities": [
+        {
+          "name": "Sumo Wrestling Stable",
+          "image": "/assets/img/activity-sumo.jpg",
+          "description": "Get a rare chance to watch professional sumo wrestlers during their morning practice."
+        },
+        {
+          "name": "Ghibli Museum Tour",
+          "image": "/assets/img/activity-ghibli.jpg",
+          "description": "Dive into the whimsical world of Studio Ghibli's animated films (tickets must be booked in advance)."
+        },
+        {
+          "name": "Robot Restaurant Show",
+          "image": "/assets/img/activity-robot.jpg",
+          "description": "Experience a dazzling, high-energy cabaret show unlike anything you've ever seen."
+        }
+      ],
+      "includedStay": {
+        "name": "Park Hyatt Tokyo",
+        "image": "/assets/img/stay-parkhyatt.jpg",
+        "description": "Featured in 'Lost in Translation', this hotel offers sophisticated luxury and stunning panoramic views of the city and Mount Fuji from its upper floors in the Shinjuku Park Tower.",
+        "amenities": [
+          "Indoor Pool",
+          "Michelin-star Restaurant",
+          "Spa and Wellness Center"
+        ]
+      },
+      "foodAndRestaurants": {
+        "localCuisine": [
+          {
+            "name": "Sushi & Sashimi",
+            "description": "Fresh, expertly prepared raw fish, a cornerstone of Japanese cuisine."
+          },
+          {
+            "name": "Ramen",
+            "description": "A flavorful noodle soup with various broths, toppings, and regional styles."
+          },
+          {
+            "name": "Tempura",
+            "description": "Lightly battered and deep-fried seafood and vegetables."
+          }
+        ],
+        "recommendedRestaurants": [
+          {
+            "name": "Sukiyabashi Jiro",
+            "specialty": "A world-renowned sushi restaurant (reservations are essential)."
+          },
+          {
+            "name": "Ichiran Ramen",
+            "specialty": "Famous for its delicious Tonkotsu ramen and customizable solo dining booths."
+          },
+          {
+            "name": "Gonpachi Nishiazabu",
+            "specialty": "The inspiration for the restaurant in 'Kill Bill', serving a wide range of Japanese food."
+          }
+        ]
+      },
+      "recommendedHotels": [
+        {
+          "name": "Aman Tokyo",
+          "image": "/assets/img/hotel-aman.jpg",
+          "rating": 5
+        },
+        {
+          "name": "Imperial Hotel",
+          "image": "/assets/img/hotel-imperial.jpg",
+          "rating": 4
+        },
+        {
+          "name": "Mandarin Oriental",
+          "image": "/assets/img/hotel-mandarin.jpg",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": "tour3",
+      "destination": "Roman Holiday",
+      "location": "Rome, Italy",
+      "fullDescription": "Discover the heart of the Roman Empire. This journey takes you to the iconic Colosseum, the Roman Forum, and the spiritual Vatican City. Toss a coin in the Trevi Fountain, enjoy authentic Italian pasta, and soak in the timeless beauty of Rome.",
+      "details": {
+        "duration": "6 Days",
+        "price": "165000"
+      },
+      "galleryImages": [
+        {
+          "src": "/assets/img/rome-gallery-1.jpg",
+          "alt": "Vatican City"
+        },
+        {
+          "src": "/assets/img/rome-gallery-2.jpg",
+          "alt": "Trevi Fountain"
+        },
+        {
+          "src": "/assets/img/rome-gallery-3.jpg",
+          "alt": "Roman Forum"
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Benvenuto a Roma!",
+          "description": "Arrive in Rome and transfer to your hotel. Enjoy a welcome dinner at a traditional trattoria."
+        },
+        {
+          "day": "Day 2",
+          "title": "Ancient Rome",
+          "description": "Take a guided tour of the Colosseum, Roman Forum, and Palatine Hill, the birthplace of ancient Rome."
+        },
+        {
+          "day": "Day 3",
+          "title": "Vatican City",
+          "description": "Explore St. Peter's Basilica, St. Peter's Square, and the Vatican Museums, including the Sistine Chapel."
+        }
+      ],
+      "placesToVisit": [
+        {
+          "name": "The Colosseum",
+          "image": "/assets/img/visit-colosseum.jpg",
+          "description": "The largest ancient amphitheater ever built, an iconic symbol of Imperial Rome."
+        },
+        {
+          "name": "Vatican City",
+          "image": "/assets/img/visit-vatican.jpg",
+          "description": "Home to St. Peter's Basilica and the Vatican Museums, filled with artistic masterpieces."
+        },
+        {
+          "name": "Roman Forum",
+          "image": "/assets/img/visit-forum.jpg",
+          "description": "The sprawling ruins of the center of ancient Roman public life."
+        }
+      ],
+      "activities": [
+        {
+          "name": "Throw a Coin in Trevi",
+          "image": "/assets/img/activity-trevi.jpg",
+          "description": "Participate in the legend that ensures your return to Rome by tossing a coin into the fountain."
+        },
+        {
+          "name": "Pasta Making Class",
+          "image": "/assets/img/activity-pasta.jpg",
+          "description": "Learn to make authentic Italian pasta from scratch in a fun, hands-on cooking class."
+        },
+        {
+          "name": "Explore Trastevere",
+          "image": "/assets/img/activity-trastevere.jpg",
+          "description": "Wander the charming, ivy-covered cobblestone streets of Rome's bohemian neighborhood."
+        }
+      ],
+      "includedStay": {
+        "name": "Hotel Artemide",
+        "image": "/assets/img/stay-artemide.jpg",
+        "description": "Your stay is at this 19th-century palace in the heart of the city. Known for its elegant rooms and a rooftop bar with panoramic views, it's a perfect Roman retreat.",
+        "amenities": [
+          "Free WiFi",
+          "Rooftop Bar & Restaurant",
+          "Full-service Spa"
+        ]
+      },
+      "foodAndRestaurants": {
+        "localCuisine": [
+          {
+            "name": "Cacio e Pepe",
+            "description": "A classic Roman pasta dish made with Pecorino Romano cheese and black pepper."
+          },
+          {
+            "name": "Carbonara",
+            "description": "A rich pasta with eggs, Pecorino cheese, guanciale (cured pork cheek), and black pepper."
+          },
+          {
+            "name": "Gelato",
+            "description": "The authentic Italian version of ice cream, denser and more flavorful."
+          }
+        ],
+        "recommendedRestaurants": [
+          {
+            "name": "Roscioli Salumeria con Cucina",
+            "specialty": "A renowned deli and restaurant for classic Roman dishes."
+          },
+          {
+            "name": "Da Enzo al 29",
+            "specialty": "An authentic Trastevere trattoria beloved by locals."
+          },
+          {
+            "name": "Pizzarium Bonci",
+            "specialty": "Considered one of the best places for gourmet pizza al taglio (by the slice)."
+          }
+        ]
+      },
+      "recommendedHotels": [
+        {
+          "name": "Hotel Eden",
+          "image": "/assets/img/hotel-eden.jpg",
+          "rating": 5
+        },
+        {
+          "name": "St. Regis Rome",
+          "image": "/assets/img/hotel-st-regis.jpg",
+          "rating": 5
+        },
+        {
+          "name": "The Pantheon Iconic Rome Hotel",
+          "image": "/assets/img/hotel-pantheon.jpg",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "id": "tour4",
+      "destination": "Egyptian Wonders",
+      "location": "Cairo & Luxor, Egypt",
+      "fullDescription": "Journey back in time to the land of pyramids and pharaohs. Witness the magnificent Pyramids of Giza and the Sphinx, explore the bustling Khan el-Khalili bazaar, and cruise the Nile River to discover the temples of Luxor and Karnak.",
+      "details": {
+        "duration": "10 Days",
+        "price": "250000"
+      },
+      "galleryImages": [
+        {
+          "src": "/assets/img/egypt-gallery-1.jpg",
+          "alt": "Karnak Temple in Luxor"
+        },
+        {
+          "src": "/assets/img/egypt-gallery-2.jpg",
+          "alt": "Nile River Cruise"
+        },
+        {
+          "src": "/assets/img/egypt-gallery-3.jpg",
+          "alt": "Khan el-Khalili bazaar"
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival in Cairo",
+          "description": "Welcome to Cairo. Transfer to your hotel with views of the Nile."
+        },
+        {
+          "day": "Day 2",
+          "title": "The Great Pyramids",
+          "description": "Visit the Giza Plateau to see the Great Pyramids and the Sphinx. In the afternoon, explore the Egyptian Museum."
+        },
+        {
+          "day": "Day 3",
+          "title": "Fly to Luxor & Cruise",
+          "description": "Take a morning flight to Luxor. Board your Nile cruise ship and visit the magnificent Karnak Temple."
+        }
+      ],
+      "placesToVisit": [
+        {
+          "name": "Pyramids of Giza",
+          "image": "img/visit-pyramids.jpg",
+          "description": "The last surviving of the Seven Wonders of the Ancient World, guarded by the Great Sphinx."
+        },
+        {
+          "name": "Valley of the Kings",
+          "image": "img/visit-valleyofkings.jpg",
+          "description": "The ancient burial ground for pharaohs like Tutankhamun, with decorated tombs."
+        },
+        {
+          "name": "Karnak Temple",
+          "image": "img/visit-karnak.jpg",
+          "description": "A vast complex of temples, chapels, and pylons dedicated to the Theban triad."
+        }
+      ],
+      "activities": [
+        {
+          "name": "Nile River Cruise",
+          "image": "/assets/img/activity-nile.jpg",
+          "description": "Sail between Luxor and Aswan on a traditional felucca or a luxury cruiser."
+        },
+        {
+          "name": "Hot Air Balloon over Luxor",
+          "image": "/assets/img/activity-balloon.jpg",
+          "description": "Witness a stunning sunrise over the temples and tombs of the West Bank from above."
+        },
+        {
+          "name": "Shop at Khan el-Khalili",
+          "image": "/assets/img/activity-bazaar.jpg",
+          "description": "Get lost in the vibrant, bustling lanes of Cairo's historic bazaar."
+        }
+      ],
+      "includedStay": {
+        "name": "Marriott Mena House, Cairo",
+        "image": "/assets/img/stay-menahouse.jpg",
+        "description": "Stay at a historic palace with its own rich history, offering unparalleled views of the Great Pyramids from its gardens, pools, and rooms. A truly once-in-a-lifetime location.",
+        "amenities": [
+          "Pyramid Views",
+          "Outdoor Pool",
+          "Multiple Restaurants",
+          "Spa"
+        ]
+      },
+      "foodAndRestaurants": {
+        "localCuisine": [
+          {
+            "name": "Koshari",
+            "description": "Egypt's national dish, a unique and flavorful mix of rice, lentils, pasta, and chickpeas."
+          },
+          {
+            "name": "Ful Medames",
+            "description": "A staple breakfast food made from cooked fava beans seasoned with oil, cumin, and parsley."
+          },
+          {
+            "name": "Mahshi",
+            "description": "A beloved comfort food of vegetables (like grape leaves or cabbage) stuffed with a spiced rice mixture."
+          }
+        ],
+        "recommendedRestaurants": [
+          {
+            "name": "Abou Tarek",
+            "specialty": "A famous Cairo institution dedicated to perfecting the art of Koshari."
+          },
+          {
+            "name": "Naguib Mahfouz Cafe",
+            "specialty": "Historic cafe in the Khan el-Khalili for traditional food and atmosphere."
+          },
+          {
+            "name": "Sofra Restaurant & Cafe",
+            "specialty": "Authentic Egyptian cuisine in a beautifully decorated setting in Luxor."
+          }
+        ]
+      },
+      "recommendedHotels": [
+        {
+          "name": "Sofitel Winter Palace",
+          "image": "/assets/img/hotel-winter-palace.jpg",
+          "rating": 5
+        },
+        {
+          "name": "Hilton Luxor Resort",
+          "image": "/assets/img/hotel-hilton-luxor.jpg",
+          "rating": 4
+        },
+        {
+          "name": "The Nile Ritz-Carlton",
+          "image": "/assets/img/hotel-ritz-cairo.jpg",
+          "rating": 5
+        }
+      ]
+    }
+  ]
+}

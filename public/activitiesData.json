@@ -1,0 +1,2764 @@
+{
+  "cities": [
+    {
+      "city": "Manali",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Bungy Jumping",
+          "category": "Adventure",
+          "description": "Detailed description of activity 1 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Manali popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/bungy_jumping.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rafting",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Manali popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rafting.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Meditation",
+          "category": "Relaxtion",
+          "description": "Detailed description of activity 3 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Manali popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/meditation.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Yoga",
+          "category": "Relaxtion",
+          "description": "Detailed description of activity 4 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Manali popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/Yoga.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Swimming",
+          "category": "Adventure",
+          "description": "Detailed description of activity 5 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Manali popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/swimming.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Cooking",
+          "category": "Culinary",
+          "description": "Detailed description of activity 6 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Manali popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/cooking1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Manali Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Manali popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/city_tour.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Trekking",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Manali popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/treking.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Cultural Dance",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Manali popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/cultural_dance.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Spa Treatment",
+          "category": "Relaxtion",
+          "description": "Detailed description of activity 10 in Manali, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Manali popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/spatreatment.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Rishikesh",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Rishikesh Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Rishikesh Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Rishikesh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Rishikesh popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/rishikesh_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Goa",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Goa Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Goa popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Goa popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Goa popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Goa popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Goa popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Goa popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Goa popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Goa popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Goa popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Goa Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Goa, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Goa popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/goa_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Jaipur",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Jaipur Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Jaipur popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Jaipur popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Jaipur popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Jaipur popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Jaipur popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Jaipur popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Jaipur popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Jaipur popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Jaipur popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Jaipur Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Jaipur, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Jaipur popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/jaipur_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Leh",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Leh Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Leh popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/assets/img/leh_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Leh popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Leh popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Leh popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Leh popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Leh popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Leh popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Leh popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Leh popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Leh Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Leh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Leh popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/leh_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Kerala (Munnar)",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Kerala (Munnar) Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Kerala (Munnar) Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Kerala (Munnar), including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Kerala (Munnar) popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/kerala_(munnar)_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Darjeeling",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Darjeeling Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Darjeeling Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Darjeeling, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Darjeeling popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/darjeeling_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Varanasi",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Varanasi Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Varanasi popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Varanasi popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Varanasi popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Varanasi popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Varanasi popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Varanasi popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Varanasi popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Varanasi popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Varanasi popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Varanasi Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Varanasi, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Varanasi popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/varanasi_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Andaman Islands",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Andaman Islands Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Andaman Islands Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Andaman Islands, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Andaman Islands popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/andaman_islands_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Ladakh",
+      "country": "India",
+      "activities": [
+        {
+          "title": "Ladakh Activity 1",
+          "category": "Cultural",
+          "description": "Detailed description of activity 1 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "3 hours",
+          "difficulty": "Moderate",
+          "groupSize": "6-11 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1200,
+          "currency": "INR",
+          "location": "Ladakh popular spot 1",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity1.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 2",
+          "category": "Adventure",
+          "description": "Detailed description of activity 2 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "4 hours",
+          "difficulty": "Moderate",
+          "groupSize": "7-12 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1400,
+          "currency": "INR",
+          "location": "Ladakh popular spot 2",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity2.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 3",
+          "category": "Cultural",
+          "description": "Detailed description of activity 3 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "5 hours",
+          "difficulty": "Easy",
+          "groupSize": "8-13 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1600,
+          "currency": "INR",
+          "location": "Ladakh popular spot 3",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity3.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 4",
+          "category": "Adventure",
+          "description": "Detailed description of activity 4 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "6 hours",
+          "difficulty": "Moderate",
+          "groupSize": "9-14 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 1800,
+          "currency": "INR",
+          "location": "Ladakh popular spot 4",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity4.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 5",
+          "category": "Cultural",
+          "description": "Detailed description of activity 5 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "7 hours",
+          "difficulty": "Moderate",
+          "groupSize": "10-15 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2000,
+          "currency": "INR",
+          "location": "Ladakh popular spot 5",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity5.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 6",
+          "category": "Adventure",
+          "description": "Detailed description of activity 6 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "8 hours",
+          "difficulty": "Easy",
+          "groupSize": "11-16 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2200,
+          "currency": "INR",
+          "location": "Ladakh popular spot 6",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity6.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 7",
+          "category": "Cultural",
+          "description": "Detailed description of activity 7 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "9 hours",
+          "difficulty": "Moderate",
+          "groupSize": "12-17 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2400,
+          "currency": "INR",
+          "location": "Ladakh popular spot 7",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity7.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 8",
+          "category": "Adventure",
+          "description": "Detailed description of activity 8 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "10 hours",
+          "difficulty": "Moderate",
+          "groupSize": "13-18 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2600,
+          "currency": "INR",
+          "location": "Ladakh popular spot 8",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity8.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 9",
+          "category": "Cultural",
+          "description": "Detailed description of activity 9 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "11 hours",
+          "difficulty": "Easy",
+          "groupSize": "14-19 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 2800,
+          "currency": "INR",
+          "location": "Ladakh popular spot 9",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity9.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        },
+        {
+          "title": "Ladakh Activity 10",
+          "category": "Adventure",
+          "description": "Detailed description of activity 10 in Ladakh, including cultural context, local experiences, and adventure highlights.",
+          "duration": "12 hours",
+          "difficulty": "Moderate",
+          "groupSize": "15-20 people",
+          "includes": [
+            "Guide",
+            "Equipment",
+            "Snacks"
+          ],
+          "price": 3000,
+          "currency": "INR",
+          "location": "Ladakh popular spot 10",
+          "bestSeason": "Year-round",
+          "image": "/img/ladakh_activity10.png",
+          "warnings": [
+            "Not suitable for people with chronic health issues.",
+            "Avoid during extreme weather conditions."
+          ],
+          "safety": [
+            "Always wear safety gear provided.",
+            "Stay hydrated and follow the guide’s instructions.",
+            "Do not wander off from the group."
+          ]
+        }
+      ]
+    }
+  ]
+}

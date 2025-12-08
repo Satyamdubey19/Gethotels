@@ -1,0 +1,2618 @@
+{
+  "DED-DEL": [
+    {
+      "id": 1,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2046",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "08:30",
+      "arrivalTime": "09:30",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4500,
+        "business": 11250,
+        "first": 22500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 2,
+      "airline": "Vistara",
+      "flightNumber": "UK 818",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "10:15",
+      "arrivalTime": "11:20",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 5200,
+        "business": 13000,
+        "first": 26000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 3,
+      "airline": "Air India",
+      "flightNumber": "AI 422",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "12:00",
+      "arrivalTime": "13:00",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4800,
+        "business": 12000,
+        "first": 24000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 4,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 2345",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "14:45",
+      "arrivalTime": "15:55",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4300,
+        "business": 10750,
+        "first": 21500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 5,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2050",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "16:00",
+      "arrivalTime": "17:00",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4650,
+        "business": 11625,
+        "first": 23250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 6,
+      "airline": "Vistara",
+      "flightNumber": "UK 820",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "18:30",
+      "arrivalTime": "19:35",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 5500,
+        "business": 13750,
+        "first": 27500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 7,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1102",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "07:00",
+      "arrivalTime": "08:05",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 4250,
+        "business": 10625,
+        "first": 21250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 8,
+      "airline": "Air India",
+      "flightNumber": "AI 424",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "20:00",
+      "arrivalTime": "21:00",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 5100,
+        "business": 12750,
+        "first": 25500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 9,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 2349",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "11:30",
+      "arrivalTime": "12:40",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4400,
+        "business": 11000,
+        "first": 22000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 10,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2052",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "19:15",
+      "arrivalTime": "20:15",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4900,
+        "business": 12250,
+        "first": 24500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "DEL-DED": [
+    {
+      "id": 11,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2045",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "07:00",
+      "arrivalTime": "08:00",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4450,
+        "business": 11125,
+        "first": 22250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 12,
+      "airline": "Vistara",
+      "flightNumber": "UK 817",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "08:45",
+      "arrivalTime": "09:50",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 5150,
+        "business": 12875,
+        "first": 25750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 13,
+      "airline": "Air India",
+      "flightNumber": "AI 421",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "10:30",
+      "arrivalTime": "11:30",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4750,
+        "business": 11875,
+        "first": 23750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 14,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 2344",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "13:15",
+      "arrivalTime": "14:25",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4250,
+        "business": 10625,
+        "first": 21250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 15,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2049",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "14:30",
+      "arrivalTime": "15:30",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4600,
+        "business": 11500,
+        "first": 23000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 16,
+      "airline": "Vistara",
+      "flightNumber": "UK 819",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "17:00",
+      "arrivalTime": "18:05",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 5450,
+        "business": 13625,
+        "first": 27250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 17,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1101",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "05:30",
+      "arrivalTime": "06:35",
+      "duration": "1h 05m",
+      "pricing": {
+        "economy": 4150,
+        "business": 10375,
+        "first": 20750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 18,
+      "airline": "Air India",
+      "flightNumber": "AI 423",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "18:30",
+      "arrivalTime": "19:30",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 5050,
+        "business": 12625,
+        "first": 25250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 19,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 2348",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "10:00",
+      "arrivalTime": "11:10",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4350,
+        "business": 10875,
+        "first": 21750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 20,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2051",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "DED",
+        "city": "Dehradun"
+      },
+      "departureDate": "2025-10-15",
+      "arrivalDate": "2025-10-15",
+      "returnDate": "2025-10-22",
+      "departureTime": "17:45",
+      "arrivalTime": "18:45",
+      "duration": "1h 00m",
+      "pricing": {
+        "economy": 4850,
+        "business": 12125,
+        "first": 24250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "BOM-BLR": [
+    {
+      "id": 21,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1305",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "05:45",
+      "arrivalTime": "07:25",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 5800,
+        "business": 14500,
+        "first": 29000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 22,
+      "airline": "Vistara",
+      "flightNumber": "UK 993",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "09:00",
+      "arrivalTime": "10:45",
+      "duration": "1h 45m",
+      "pricing": {
+        "economy": 6500,
+        "business": 16250,
+        "first": 32500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 23,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5301",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "11:20",
+      "arrivalTime": "13:00",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6100,
+        "business": 15250,
+        "first": 30500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 24,
+      "airline": "Air India",
+      "flightNumber": "AI 589",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "07:30",
+      "arrivalTime": "09:10",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6300,
+        "business": 15750,
+        "first": 31500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 25,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 505",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "14:00",
+      "arrivalTime": "15:50",
+      "duration": "1h 50m",
+      "pricing": {
+        "economy": 5700,
+        "business": 14250,
+        "first": 28500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 26,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5305",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "16:45",
+      "arrivalTime": "18:25",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6200,
+        "business": 15500,
+        "first": 31000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 27,
+      "airline": "Vistara",
+      "flightNumber": "UK 991",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "18:00",
+      "arrivalTime": "19:45",
+      "duration": "1h 45m",
+      "pricing": {
+        "economy": 6800,
+        "business": 17000,
+        "first": 34000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 28,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1307",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "20:10",
+      "arrivalTime": "21:50",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 5900,
+        "business": 14750,
+        "first": 29500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 29,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5309",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "22:00",
+      "arrivalTime": "23:40",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6000,
+        "business": 15000,
+        "first": 30000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 30,
+      "airline": "Air India",
+      "flightNumber": "AI 591",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "13:15",
+      "arrivalTime": "14:55",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6400,
+        "business": 16000,
+        "first": 32000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    }
+  ],
+  "BLR-BOM": [
+    {
+      "id": 31,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1306",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "08:15",
+      "arrivalTime": "09:55",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 5950,
+        "business": 14875,
+        "first": 29750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 32,
+      "airline": "Vistara",
+      "flightNumber": "UK 994",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "11:30",
+      "arrivalTime": "13:15",
+      "duration": "1h 45m",
+      "pricing": {
+        "economy": 6600,
+        "business": 16500,
+        "first": 33000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 33,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5302",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "13:50",
+      "arrivalTime": "15:30",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6150,
+        "business": 15375,
+        "first": 30750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 34,
+      "airline": "Air India",
+      "flightNumber": "AI 590",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "10:00",
+      "arrivalTime": "11:40",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6350,
+        "business": 15875,
+        "first": 31750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 35,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 506",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "16:40",
+      "arrivalTime": "18:30",
+      "duration": "1h 50m",
+      "pricing": {
+        "economy": 5750,
+        "business": 14375,
+        "first": 28750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 36,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5306",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "19:15",
+      "arrivalTime": "20:55",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6250,
+        "business": 15625,
+        "first": 31250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 37,
+      "airline": "Vistara",
+      "flightNumber": "UK 992",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "20:30",
+      "arrivalTime": "22:15",
+      "duration": "1h 45m",
+      "pricing": {
+        "economy": 6850,
+        "business": 17125,
+        "first": 34250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 38,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1308",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-23",
+      "departureTime": "22:40",
+      "arrivalTime": "00:20",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 5950,
+        "business": 14875,
+        "first": 29750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 39,
+      "airline": "IndiGo",
+      "flightNumber": "6E 5310",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "06:00",
+      "arrivalTime": "07:40",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6050,
+        "business": 15125,
+        "first": 30250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 40,
+      "airline": "Air India",
+      "flightNumber": "AI 592",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "BLR",
+        "city": "Bengaluru"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-16",
+      "arrivalDate": "2025-10-16",
+      "returnDate": "2025-10-23",
+      "departureTime": "15:45",
+      "arrivalTime": "17:25",
+      "duration": "1h 40m",
+      "pricing": {
+        "economy": 6450,
+        "business": 16125,
+        "first": 32250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "/img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    }
+  ],
+  "CCU-MAA": [
+    {
+      "id": 41,
+      "airline": "IndiGo",
+      "flightNumber": "6E 6123",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "to": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "05:50",
+      "arrivalTime": "08:20",
+      "duration": "2h 30m",
+      "pricing": {
+        "economy": 6800,
+        "business": 17000,
+        "first": 34000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 42,
+      "airline": "Air India",
+      "flightNumber": "AI 765",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "to": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "09:10",
+      "arrivalTime": "11:45",
+      "duration": "2h 35m",
+      "pricing": {
+        "economy": 7200,
+        "business": 18000,
+        "first": 36000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 43,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 623",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "to": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "12:00",
+      "arrivalTime": "14:40",
+      "duration": "2h 40m",
+      "pricing": {
+        "economy": 6500,
+        "business": 16250,
+        "first": 32500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 44,
+      "airline": "IndiGo",
+      "flightNumber": "6E 6125",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "to": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "15:30",
+      "arrivalTime": "18:00",
+      "duration": "2h 30m",
+      "pricing": {
+        "economy": 7000,
+        "business": 17500,
+        "first": 35000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 45,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1501",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "to": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "18:45",
+      "arrivalTime": "21:20",
+      "duration": "2h 35m",
+      "pricing": {
+        "economy": 6700,
+        "business": 16750,
+        "first": 33500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "MAA-CCU": [
+    {
+      "id": 46,
+      "airline": "IndiGo",
+      "flightNumber": "6E 6124",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "to": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "09:00",
+      "arrivalTime": "11:30",
+      "duration": "2h 30m",
+      "pricing": {
+        "economy": 6900,
+        "business": 17250,
+        "first": 34500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 47,
+      "airline": "Air India",
+      "flightNumber": "AI 766",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "to": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "12:30",
+      "arrivalTime": "15:05",
+      "duration": "2h 35m",
+      "pricing": {
+        "economy": 7300,
+        "business": 18250,
+        "first": 36500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "/img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 48,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 624",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "to": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "15:20",
+      "arrivalTime": "18:00",
+      "duration": "2h 40m",
+      "pricing": {
+        "economy": 6600,
+        "business": 16500,
+        "first": 33000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 49,
+      "airline": "IndiGo",
+      "flightNumber": "6E 6126",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "to": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-17",
+      "returnDate": "2025-10-24",
+      "departureTime": "18:40",
+      "arrivalTime": "21:10",
+      "duration": "2h 30m",
+      "pricing": {
+        "economy": 7100,
+        "business": 17750,
+        "first": 35500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 50,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1502",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "MAA",
+        "city": "Chennai"
+      },
+      "to": {
+        "code": "CCU",
+        "city": "Kolkata"
+      },
+      "departureDate": "2025-10-17",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-24",
+      "departureTime": "22:00",
+      "arrivalTime": "00:35",
+      "duration": "2h 35m",
+      "pricing": {
+        "economy": 6800,
+        "business": 17000,
+        "first": 34000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "DEL-BOM": [
+    {
+      "id": 51,
+      "airline": "Vistara",
+      "flightNumber": "UK 933",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "06:00",
+      "arrivalTime": "08:10",
+      "duration": "2h 10m",
+      "pricing": {
+        "economy": 7200,
+        "business": 18000,
+        "first": 36000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 52,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2021",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "07:30",
+      "arrivalTime": "09:45",
+      "duration": "2h 15m",
+      "pricing": {
+        "economy": 6900,
+        "business": 17250,
+        "first": 34500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 53,
+      "airline": "Air India",
+      "flightNumber": "AI 805",
+      "aircraft": "Boeing 777",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "08:45",
+      "arrivalTime": "11:00",
+      "duration": "2h 15m",
+      "pricing": {
+        "economy": 7500,
+        "business": 18750,
+        "first": 37500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "/img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 54,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1111",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "10:00",
+      "arrivalTime": "12:10",
+      "duration": "2h 10m",
+      "pricing": {
+        "economy": 6700,
+        "business": 16750,
+        "first": 33500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 55,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 8701",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "to": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "11:30",
+      "arrivalTime": "13:50",
+      "duration": "2h 20m",
+      "pricing": {
+        "economy": 6500,
+        "business": 16250,
+        "first": 32500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "BOM-DEL": [
+    {
+      "id": 56,
+      "airline": "Vistara",
+      "flightNumber": "UK 934",
+      "aircraft": "Boeing 787 Dreamliner",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "09:00",
+      "arrivalTime": "11:10",
+      "duration": "2h 10m",
+      "pricing": {
+        "economy": 7300,
+        "business": 18250,
+        "first": 36500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 57,
+      "airline": "IndiGo",
+      "flightNumber": "6E 2022",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "10:30",
+      "arrivalTime": "12:45",
+      "duration": "2h 15m",
+      "pricing": {
+        "economy": 7000,
+        "business": 17500,
+        "first": 35000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 58,
+      "airline": "Air India",
+      "flightNumber": "AI 806",
+      "aircraft": "Boeing 777",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "11:45",
+      "arrivalTime": "14:00",
+      "duration": "2h 15m",
+      "pricing": {
+        "economy": 7600,
+        "business": 19000,
+        "first": 38000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 59,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1112",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "13:00",
+      "arrivalTime": "15:10",
+      "duration": "2h 10m",
+      "pricing": {
+        "economy": 6800,
+        "business": 17000,
+        "first": 34000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 60,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 8702",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "BOM",
+        "city": "Mumbai"
+      },
+      "to": {
+        "code": "DEL",
+        "city": "Delhi"
+      },
+      "departureDate": "2025-10-18",
+      "arrivalDate": "2025-10-18",
+      "returnDate": "2025-10-25",
+      "departureTime": "14:30",
+      "arrivalTime": "16:50",
+      "duration": "2h 20m",
+      "pricing": {
+        "economy": 6600,
+        "business": 16500,
+        "first": 33000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "HYD-GOI": [
+    {
+      "id": 61,
+      "airline": "IndiGo",
+      "flightNumber": "6E 712",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "to": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "08:00",
+      "arrivalTime": "09:15",
+      "duration": "1h 15m",
+      "pricing": {
+        "economy": 3500,
+        "business": 8750,
+        "first": 17500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 62,
+      "airline": "Air India",
+      "flightNumber": "AI 691",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "to": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "11:30",
+      "arrivalTime": "12:50",
+      "duration": "1h 20m",
+      "pricing": {
+        "economy": 3800,
+        "business": 9500,
+        "first": 19000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 63,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 345",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "to": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "16:00",
+      "arrivalTime": "17:25",
+      "duration": "1h 25m",
+      "pricing": {
+        "economy": 3400,
+        "business": 8500,
+        "first": 17000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "GOI-HYD": [
+    {
+      "id": 64,
+      "airline": "IndiGo",
+      "flightNumber": "6E 713",
+      "aircraft": "Airbus A320neo",
+      "from": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "to": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "10:00",
+      "arrivalTime": "11:15",
+      "duration": "1h 15m",
+      "pricing": {
+        "economy": 3600,
+        "business": 9000,
+        "first": 18000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 65,
+      "airline": "Air India",
+      "flightNumber": "AI 692",
+      "aircraft": "Airbus A321",
+      "from": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "to": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "13:45",
+      "arrivalTime": "15:05",
+      "duration": "1h 20m",
+      "pricing": {
+        "economy": 3900,
+        "business": 9750,
+        "first": 19500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AirIndiaLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (8kg)",
+        "checked": "1 checked bag (20kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 66,
+      "airline": "SpiceJet",
+      "flightNumber": "SG 346",
+      "aircraft": "Boeing 737",
+      "from": {
+        "code": "GOI",
+        "city": "Goa"
+      },
+      "to": {
+        "code": "HYD",
+        "city": "Hyderabad"
+      },
+      "departureDate": "2025-10-19",
+      "arrivalDate": "2025-10-19",
+      "returnDate": "2025-10-26",
+      "departureTime": "18:10",
+      "arrivalTime": "19:35",
+      "duration": "1h 25m",
+      "pricing": {
+        "economy": 3500,
+        "business": 8750,
+        "first": 17500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/SpicejetLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "AMD-JAI": [
+    {
+      "id": 67,
+      "airline": "Vistara",
+      "flightNumber": "UK 551",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "to": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "07:30",
+      "arrivalTime": "08:40",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4100,
+        "business": 10250,
+        "first": 20500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 68,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1221",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "to": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "12:00",
+      "arrivalTime": "13:15",
+      "duration": "1h 15m",
+      "pricing": {
+        "economy": 3900,
+        "business": 9750,
+        "first": 19500
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 69,
+      "airline": "IndiGo",
+      "flightNumber": "6E 888",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "to": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "19:00",
+      "arrivalTime": "20:10",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4200,
+        "business": 10500,
+        "first": 21000
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ],
+  "JAI-AMD": [
+    {
+      "id": 70,
+      "airline": "Vistara",
+      "flightNumber": "UK 552",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "to": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "09:20",
+      "arrivalTime": "10:30",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4150,
+        "business": 10375,
+        "first": 20750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/vistaraLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": true,
+        "inFlightEntertainment": true,
+        "meal": "Free"
+      }
+    },
+    {
+      "id": 71,
+      "airline": "Akasa Air",
+      "flightNumber": "QP 1222",
+      "aircraft": "Boeing 737 MAX",
+      "from": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "to": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "14:00",
+      "arrivalTime": "15:15",
+      "duration": "1h 15m",
+      "pricing": {
+        "economy": 3950,
+        "business": 9875,
+        "first": 19750
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/AkasaAirLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    },
+    {
+      "id": 72,
+      "airline": "IndiGo",
+      "flightNumber": "6E 889",
+      "aircraft": "Airbus A320",
+      "from": {
+        "code": "JAI",
+        "city": "Jaipur"
+      },
+      "to": {
+        "code": "AMD",
+        "city": "Ahmedabad"
+      },
+      "departureDate": "2025-10-20",
+      "arrivalDate": "2025-10-20",
+      "returnDate": "2025-10-27",
+      "departureTime": "20:50",
+      "arrivalTime": "22:00",
+      "duration": "1h 10m",
+      "pricing": {
+        "economy": 4250,
+        "business": 10625,
+        "first": 21250
+      },
+      "stops": "Non-stop",
+      "logoUrl": "img/indigoLogo.png",
+      "baggage": {
+        "carryOn": "1 carry-on bag (7kg)",
+        "checked": "1 checked bag (15kg)"
+      },
+      "amenities": {
+        "wifi": false,
+        "inFlightEntertainment": false,
+        "meal": "Paid"
+      }
+    }
+  ]
+}

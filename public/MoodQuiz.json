@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Serenity Shores Resort",
+    "moods": [
+      "relax",
+      "calm",
+      "peaceful",
+      "natural",
+      "pampered"
+    ],
+    "description": "An oceanfront paradise designed for ultimate relaxation, with a world-class spa and private beach access.",
+    "imageUrl": "https://placehold.co/600x400/81e6d9/ffffff?text=Serenity+Shores",
+    "reason": "Because you're seeking a calm, relaxing escape by the water."
+  },
+  {
+    "name": "The Summit Lodge",
+    "moods": [
+      "adventure",
+      "energetic",
+      "natural",
+      "peaceful"
+    ],
+    "description": "Nestled in the mountains, this lodge is the perfect base for hiking, exploring, and breathing in the fresh air.",
+    "imageUrl": "https://placehold.co/600x400/a0aec0/ffffff?text=Summit+Lodge",
+    "reason": "Perfect for the adventurous spirit craving mountain scenery."
+  },
+  {
+    "name": "The Executive Tower",
+    "moods": [
+      "focused",
+      "professional",
+      "urban",
+      "modern"
+    ],
+    "description": "A state-of-the-art hotel in the heart of the business district, offering high-speed Wi-Fi and premium meeting facilities.",
+    "imageUrl": "https://placehold.co/600x400/4a5568/ffffff?text=Executive+Tower",
+    "reason": "Designed for the focused business traveler who values efficiency and location."
+  },
+  {
+    "name": "Velvet Rose Boutique Hotel",
+    "moods": [
+      "romantic",
+      "intimate",
+      "sophisticated",
+      "cultural"
+    ],
+    "description": "An intimate and charming hotel in the historic district, perfect for a romantic getaway with a touch of luxury.",
+    "imageUrl": "https://placehold.co/600x400/d53f8c/ffffff?text=Velvet+Rose",
+    "reason": "An ideal choice for a romantic and intimate escape."
+  },
+  {
+    "name": "Urban Explorer Hub",
+    "moods": [
+      "energetic",
+      "social",
+      "urban",
+      "modern",
+      "adventure"
+    ],
+    "description": "A vibrant, modern hotel in the city center, surrounded by the best nightlife, shops, and attractions.",
+    "imageUrl": "https://placehold.co/600x400/f56565/ffffff?text=Urban+Hub",
+    "reason": "For those who want to be in the heart of the action and explore the city."
+  },
+  {
+    "name": "The Grand Imperial",
+    "moods": [
+      "sophisticated",
+      "indulgent",
+      "pampered",
+      "cultural"
+    ],
+    "description": "Experience five-star luxury with world-class dining, opulent suites, and impeccable service.",
+    "imageUrl": "httpss://placehold.co/600x400/ecc94b/ffffff?text=Grand+Imperial",
+    "reason": "When you're in the mood for indulgent, sophisticated luxury."
+  },
+  {
+    "name": "Rainforest Retreat Eco-Lodge",
+    "moods": [
+      "natural",
+      "peaceful",
+      "adventure",
+      "calm"
+    ],
+    "description": "Disconnect and reconnect with nature in this sustainable lodge deep within the lush, green landscape.",
+    "imageUrl": "https://placehold.co/600x400/48bb78/ffffff?text=Eco-Lodge",
+    "reason": "For a peaceful, natural retreat away from it all."
+  },
+  {
+    "name": "The Artisan's Quarters",
+    "moods": [
+      "cultural",
+      "romantic",
+      "sophisticated",
+      "intimate"
+    ],
+    "description": "Located in a historic, cobblestone district, this hotel celebrates local art and culture.",
+    "imageUrl": "https://placehold.co/600x400/a5b4fc/ffffff?text=Artisan's+Quarters",
+    "reason": "A perfect match for your craving for culture and history."
+  }
+]

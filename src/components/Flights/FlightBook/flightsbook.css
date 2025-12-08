@@ -1,0 +1,420 @@
+:root {
+  --primary-color: #0077b6;
+  --primary-dark: #023e8a;
+  --secondary-color: #e0f7fa;
+  --text-dark: #212529;
+  --text-light: #6c757d;
+  --white: #ffffff;
+  --light-gray: #f8f9fa;
+  --border-color: #dee2e6;
+  --error-color: #dc3545;
+  --card-shadow: 0 4px 8px rgba(0, 0, 0, 0.05), 0 10px 20px rgba(0, 0, 0, 0.05);
+  --card-shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.07),
+    0 15px 25px rgba(0, 0, 0, 0.07);
+  --border-radius: 12px;
+  --transition: all 0.3s ease-in-out;
+  --font-serif: "Lora", "Georgia", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+
+
+.flights-book-body-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.flights-book-page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.flights-book-page-header h1 {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.flights-book-page-header p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.user-details-card,
+.flight-summary-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+  border: 1px solid var(--border-color);
+}
+
+.user-details-card:hover,
+.flight-summary-card:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-5px);
+}
+
+.user-details-card h2,
+.flight-summary-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+/* 
+.form-group {
+  margin-bottom: 20px;
+} */
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.15);
+}
+
+.form-group input.invalid {
+  border-color: var(--error-color);
+}
+
+.form-group .error-message {
+  color: var(--error-color);
+  font-size: 0.875em;
+  margin-top: 5px;
+  min-height: 1em; 
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row > .form-group {
+  flex: 1;
+}
+
+.gender-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.gender-options input[type="radio"] {
+  margin-right: 5px;
+  width: auto;
+}
+.gender-options label {
+  margin-bottom: 0;
+  font-weight: normal;
+}
+
+.optional-heading {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+}
+
+.btn-confirm {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 10px;
+}
+
+.btn-confirm:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.flight-summary-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.flight-info .flight-path {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.flight-path .airport-code {
+  font-size: 2rem;
+  font-weight: 700;
+  display: block;
+  color: var(--text-dark);
+}
+
+.flight-path .city {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.flight-path .flight-image {
+  width: 25px;
+  height: 25px;
+  overflow: hidden;
+  display: block;
+}
+.flight-image img {
+  width: 100%;
+}
+
+.flight-path .flight-image.return-flight img {
+  transform: scaleX(-1);
+}
+
+.flight-time p {
+  margin: 5px 0;
+  color: var(--text-light);
+}
+
+.class-options {
+  display: flex;
+  gap: 10px;
+}
+
+.class-options .option {
+  flex-grow: 1;
+}
+
+.class-options input[type="radio"] {
+  display: none;
+}
+
+.class-options label {
+  display: block;
+  padding: 12px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.class-options label:hover {
+  border-color: var(--primary-color);
+}
+
+.class-options input[type="radio"]:checked + label {
+  background-color: var(--secondary-color);
+  border-color: var(--primary-color);
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.coupon-section {
+  margin-top: 30px;
+}
+
+.coupon-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.coupon-form input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.coupon-form input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.15);
+}
+
+.btn-apply {
+  padding: 0 25px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-apply:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.price-details {
+  margin-top: 30px;
+  background-color: var(--white);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  text-align: left;
+}
+
+.price-details h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.price-breakdown .price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.price-breakdown .price-row.discount span:last-child {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.price-divider {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin: 15px 0;
+}
+
+.price-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--text-dark);
+}
+
+.price-details .price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.price-details small {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  color: var(--text-light);
+}
+
+@media (max-width: 992px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* body {
+    padding: 20px 0;
+  } */
+
+  .body-container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .flights-book-page-header h1 {
+    font-size: 2rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .user-details-card,
+  .flight-summary-card {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .body-container {
+    padding: 0 15px;
+  }
+
+  .user-details-card,
+  .flight-summary-card {
+    padding: 20px 15px;
+  }
+
+  .flights-book-page-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .flights-book-page-header p {
+    font-size: 1rem;
+  }
+
+  .flight-path .airport-code {
+    font-size: 1.5rem;
+  }
+
+  .price-details .price {
+    font-size: 1.6rem;
+  }
+
+  .coupon-form {
+    flex-direction: column;
+  }
+  .coupon-form input {
+    margin-bottom: 10px;
+  }
+
+  .class-options {
+    flex-direction: column;
+  }
+}

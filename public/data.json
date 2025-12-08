@@ -1,0 +1,804 @@
+{
+  "metadata": {
+    "pageTitle": "Gethotels",
+    "charset": "UTF-8",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "lastUpdated": "2025-09-02T23:37:15-05:00"
+  },
+  "preloader": {
+    "id": "preloader",
+    "image": {
+      "src": "/assets/img/welcomegif.gif",
+      "alt": "Loading..."
+    }
+  },
+  "header": {
+    "logo": {
+      "src": "/assets/img/Logo.png",
+      "alt": "logo",
+      "href": "/index"
+    },
+    "navigation": {
+      "desktop": [
+        {
+          "text": "Stays",
+          "href": "/hotels"
+        },
+        {
+          "text": "Flights",
+          "href": "/flights"
+        },
+        {
+          "text": "Car Rental",
+          "href": "/carRental"
+        },
+        {
+          "text": "Activities",
+          "href": "/Activity"
+        }
+      ],
+      "mobile": [
+        {
+          "text": "Stays",
+          "href": "/hotels"
+        },
+        {
+          "text": "Flights",
+          "href": "/flights"
+        },
+        {
+          "text": "Car Rental",
+          "href": "/carRental"
+        },
+        {
+          "text": "Activities",
+          "href": "/Activity"
+        }
+      ]
+    },
+    "userProfile": {
+      "name": "Virat Kohli",
+      "email": "Virat.Kohli@email.com",
+      "avatar": "/assets/img/virat kohli.jpg",
+      "dropdownMenu": {
+        "items": [
+          {
+            "type": "link",
+            "text": "My Profile",
+            "href": "/Profile",
+            "iconClass": "fa-solid fa-circle-user"
+          },
+          {
+            "type": "link",
+            "text": "List Property",
+            "href": "/List",
+            "iconClass": "fa-solid fa-house-user"
+          },
+          {
+            "type": "link",
+            "text": "Post of User",
+            "href": "/postReviews",
+            "iconClass": "fa-solid fa-photo-film"
+          },
+          {
+            "type": "link",
+            "text": "Wishlist",
+            "href": "/saved",
+            "iconClass": "fa-solid fa-heart"
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "link",
+            "text": "Log-in",
+            "href": "/SignIn",
+            "action": "login",
+            "iconClass": "fa-solid fa-right-to-bracket"
+          },
+          
+          {
+            "type": "link",
+            "text": "Log Out",
+            "href": "#",
+            "iconClass": "fa-solid fa-right-from-bracket",
+            "action": "logout"
+          }
+        ]
+      }
+    }
+  },
+  "slideshow": {
+    "elementId": "slideshow",
+    "slides": [
+      {
+        "name": "Savoy",
+        "imgSrc": "/assets/img/savoyhotel.png",
+        "alt": "Savoy Hotel",
+        "id": 291
+      },
+      {
+        "name": "Hayatt",
+        "imgSrc": "/assets/img/hayatthotel.png",
+        "alt": "Hayatt Hotel",
+        "id": 292
+      },
+      {
+        "name": "Taj",
+        "imgSrc": "/assets/img/tajhoteldehradun.png",
+        "alt": "Taj Hotel Dehradun",
+        "id": 296
+      },
+      {
+        "name": "JW Marriott",
+        "imgSrc": "/assets/img/jwMarriott.png",
+        "alt": "JW Marriott Hotel",
+        "id": 293
+      },
+      {
+        "name": "Regenta",
+        "imgSrc": "/assets/img/Regentahotel.png",
+        "alt": "Regenta Hotel",
+        "id": 294
+      },
+      {
+        "name": "Seyfert Sarovar",
+        "imgSrc": "/assets/img/Sarovar.png",
+        "alt": "Seyfert Sarovar Hotel",
+        "id": 295
+      }
+    ]
+  },
+  "floatingActionButtons": [
+    {
+      "id": "ask-ai-btn",
+      "href": "ask.html",
+      "text": "Ask AI",
+      "iconClass": "fa-solid fa-robot"
+    }
+  ],
+  "searchForm": {
+    "action": "#",
+    "method": "get",
+    "fields": [
+      {
+        "type": "text",
+        "placeholder": "Mussoorie",
+        "name": "destination",
+        "required": true
+      },
+      {
+        "type": "date",
+        "name": "checkin",
+        "required": true
+      },
+      {
+        "type": "date",
+        "name": "checkout",
+        "required": true
+      }
+    ],
+    "button": {
+      "id": "search-button",
+      "type": "submit",
+      "text": "Search"
+    }
+  },
+  "holidayPackages": {
+    "heading": "Plan Your Holiday",
+    "packages": [
+      {
+        "id": "item1",
+        "href": "/tour",
+        "imgSrc": "./assets/img/nanital1.png",
+        "alt": "Nainital Lake",
+        "name": "Nainital"
+      },
+      {
+        "id": "item2",
+        "href": "/tour",
+        "imgSrc": "/assets/img/banarasGhat.png",
+        "alt": "Ghats of Varanasi",
+        "name": "Varanasi"
+      },
+      {
+        "id": "item3",
+        "href": "/tour",
+        "imgSrc": "/assets/img/Chennai.png",
+        "alt": "Chennai Temple",
+        "name": "Chennai"
+      },
+      {
+        "id": "item4",
+        "href": "/tour",
+        "imgSrc": "/assets/img/Munnar.png",
+        "alt": "Munnar Tea Plantations",
+        "name": "Munnar"
+      },
+      {
+        "id": "item5",
+        "href": "/tour",
+        "imgSrc": "/assets/img/Mumbai1.png",
+        "alt": "Gateway of India, Mumbai",
+        "name": "Mumbai"
+      },
+      {
+        "id": "item6",
+        "href": "/tour",
+        "imgSrc": "/assets/img/Shimla.png",
+        "alt": "The Ridge, Shimla",
+        "name": "Shimla"
+      }
+    ]
+  },
+  "brands": {
+    "heading": "Brands",
+    "subheading": "Select from premium hotel brands worldwide",
+    "brandList": [
+      {
+        "name": "JW",
+        "imgSrc": "/assets/img/jwbrand.png",
+        "alt": "JW Marriott Logo",
+        "href": "#"
+      },
+      {
+        "name": "Hayatt",
+        "imgSrc": "/assets/img/hayattbrand.png",
+        "alt": "Hayatt Logo",
+        "href": "#"
+      },
+      {
+        "name": "WestIn",
+        "imgSrc": "/assets/img/westIn.png",
+        "alt": "WestIn Logo",
+        "href": "#"
+      },
+      {
+        "name": "Taj",
+        "imgSrc": "/assets/img/tajbrand.png",
+        "alt": "Taj Hotels Logo",
+        "href": "#"
+      },
+      {
+        "name": "Trident",
+        "imgSrc": "/assets/img/tridentbrand.png",
+        "alt": "Trident Hotels Logo",
+        "href": "#"
+      },
+      {
+        "name": "Raddison",
+        "imgSrc": "/assets/img/RaddisonBrand.png",
+        "alt": "Raddison Logo",
+        "href": "#"
+      },
+      {
+        "name": "Hilton",
+        "imgSrc": "/assets/img/hiltonbrand.png",
+        "alt": "Hilton Logo",
+        "href": "#"
+      }
+    ]
+  },
+  "popularHotels": {
+    "heading": "Popular Hotels",
+    "iconClass": "fa-solid fa-hotel",
+    "hotels": [
+      {
+        "id": "hotel-1",
+        "href": "hotels.html",
+        "imgSrc": "/assets/img/sarovarcard.png",
+        "alt": "Seyfert Sarovar",
+        "name": "Seyfert Sarovar",
+        "location": "Dehradun, India",
+        "description": "Modern hotel with rooftop dining and stunning city views.",
+        "rating": {
+          "value": 3,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 10000,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-2",
+        "href": "#Ramada",
+        "imgSrc": "/assets/img/ramadacard.png",
+        "alt": "Ramada",
+        "name": "Ramada",
+        "location": "Dehradun, India",
+        "description": "Modern hotel with rooftop dining and stunning city views.",
+        "rating": {
+          "value": 4,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 10000,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-3",
+        "href": "#Taj",
+        "imgSrc": "/assets/img/tajcard.png",
+        "alt": "Taj Dehradun",
+        "name": "Taj Dehradun",
+        "location": "Dehradun, India",
+        "description": "Modern hotel with rooftop dining and stunning city views.",
+        "rating": {
+          "value": 2,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 10000,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-4",
+        "href": "#Hyatt",
+        "imgSrc": "/assets/img/hayattcard.png",
+        "alt": "Hyatt Regency Dehradun",
+        "name": "Hayatt Hotel",
+        "location": "Dehradun, India",
+        "description": "Luxury hotel offering spa services and fine dining and beautiful views.",
+        "rating": {
+          "value": 5,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 12000,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-5",
+        "href": "#RoyalOrchid",
+        "imgSrc": "/assets/img/Royal Orchid.jpg",
+        "alt": "Royal Orchid Fort Resort",
+        "name": "Royal Orchid",
+        "location": "Dehradun, India",
+        "description": "Elegant rooms with mountain views and conference facilities.",
+        "rating": {
+          "value": 3,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 10000,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-6",
+        "href": "#Marriott",
+        "imgSrc": "/assets/img/fairfieldcard.png",
+        "alt": "Fairfield by Marriott Dehradun",
+        "name": "Marriot",
+        "location": "Dehradun, India",
+        "description": "Premium experience with pool, gym, and gourmet cuisine.",
+        "rating": {
+          "value": 4,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 13900,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-7",
+        "href": "#RoyalOrchid2",
+        "imgSrc": "/assets/img/Royal Orchid.jpg",
+        "alt": "Royal Orchid Express",
+        "name": "Royal Orchid",
+        "location": "Dehradun, India",
+        "description": "Elegant rooms with mountain views and conference facilities.",
+        "rating": {
+          "value": 2,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 8800,
+          "period": "night"
+        }
+      },
+      {
+        "id": "hotel-8",
+        "href": "#LPVillas",
+        "imgSrc": "/assets/img/LP villas.jpg",
+        "alt": "LP Villas Boutique Hotel",
+        "name": "LP Villas",
+        "location": "Dehradun, India",
+        "description": "Affordable luxury with cozy rooms and banquet services.",
+        "rating": {
+          "value": 5,
+          "max": 5
+        },
+        "price": {
+          "currency": "INR",
+          "symbol": "₹",
+          "amount": 10000,
+          "period": "night"
+        }
+      }
+    ]
+  },
+  "tourPackages": {
+    "heading": "Unforgettable Journeys",
+    "subheading": "Discover your next adventure with our curated tour packages.",
+    "tours": [
+      {
+        "id": "tour1",
+        "href": "/worldTour/id=tour1",
+        "imgSrc": "/assets/img/parisImage.png",
+        "alt": "Eiffel Tower in Paris",
+        "destination": "Parisian Dream",
+        "description": "Explore the romantic streets and iconic landmarks of Paris.",
+        "details": {
+          "duration": "7 Days",
+          "price": "1800"
+        }
+      },
+      {
+        "id": "tour2",
+        "href": "/worldTour/id=tour2",
+        "imgSrc": "/assets/img/tokyoImage.png",
+        "alt": "Shibuya Crossing in Tokyo",
+        "destination": "Tokyo Neon & Nature",
+        "description": "Experience the vibrant culture and serene beauty of Tokyo.",
+        "details": {
+          "duration": "8 Days",
+          "price": "2200"
+        }
+      },
+      {
+        "id": "tour3",
+        "href": "/worldTour/id=tour3",
+        "imgSrc": "/assets/img/romeImage.png",
+        "alt": "The Colosseum in Rome",
+        "destination": "Roman Holiday",
+        "description": "Walk through history in the eternal city of Rome.",
+        "details": {
+          "duration": "6 Days",
+          "price": "1650"
+        }
+      },
+      {
+        "id": "tour4",
+        "href": "/worldTour/?id=tour4",
+        "imgSrc": "/assets/img/egyptImage.png",
+        "alt": "Pyramids of Giza",
+        "destination": "Egyptian Wonders",
+        "description": "Uncover the ancient mysteries of the Pharaohs.",
+        "details": {
+          "duration": "10 Days",
+          "price": "2500"
+        }
+      }
+    ]
+  },
+  "blogs": {
+    "heading": "Read the Blogs",
+    "posts": [
+      {
+        "id": "blog-1",
+        "href": "/blog",
+        "imgSrc": "/assets/img/gulmarg.jpg",
+        "alt": "Snowy mountains in Gulmarg",
+        "label": "Gulmarg, Jammu & Kashmir",
+        "title": "Meadow of Flowers",
+        "description": "Known as the \"Meadow of Flowers,\" Gulmarg transforms into a premier skiing resort. Experience one of the world's highest gondola rides and ski on powdery snow.",
+        "readMoreText": "Read More →"
+      },
+      {
+        "id": "blog-2",
+        "href": "/blog",
+        "imgSrc": "/assets/img/jaisalmer.jpg",
+        "alt": "Tourists riding camels in the Thar Desert",
+        "label": "Jaisalmer, Rajasthan",
+        "title": "The Golden City",
+        "description": "Escape the cold and explore the \"Golden City.\" Enjoy pleasant sun-filled days on a camel safari and spend a magical night camping under the stars in the Thar desert.",
+        "readMoreText": "Read More →"
+      },
+      {
+        "id": "blog-3",
+        "href": "/blog",
+        "imgSrc": "/assets/img/alleppey.jpg",
+        "alt": "A traditional houseboat on the backwaters of Alleppey",
+        "label": "Alleppey, Kerala",
+        "title": "Backwater Paradise",
+        "description": "The winter weather in Alleppey is cool and comfortable, ideal for a slow cruise through the serene backwaters on a traditional houseboat (Kettuvallam).",
+        "readMoreText": "Read More →"
+      },
+      {
+        "id": "blog-4",
+        "href": "/blog",
+        "imgSrc": "/assets/img/rann-utsav.jpg",
+        "alt": "The white salt desert of Kutch during Rann Utsav",
+        "label": "Rann of Kutch, Gujarat",
+        "title": "The White Desert",
+        "description": "Witness a surreal natural wonder as the salt marsh dries into a dazzling white desert. Visit during the Rann Utsav, a vibrant festival celebrating local culture.",
+        "readMoreText": "Read More →"
+      },
+      {
+        "id": "blog-5",
+        "href": "/blog",
+        "imgSrc": "/assets/img/goa.jpg",
+        "alt": "A sunny day at a pristine South Goa beach",
+        "label": "Goa",
+        "title": "Beach Paradise",
+        "description": "For a warm escape, winter is the perfect time to visit Goa. The weather is dry and pleasant, ideal for relaxing on beaches and enjoying the festive atmosphere.",
+        "readMoreText": "Read More →"
+      },
+      {
+        "id": "blog-6",
+        "href": "/blog",
+        "imgSrc": "/assets/img/varanasi.png",
+        "alt": "Morning boat ride on the Ganges with glowing sunrise in Varanasi",
+        "label": "Varanasi",
+        "title": "Spiritual Heart of India",
+        "description": "Varanasi, one of the world's oldest living cities, is the perfect winter destination to experience spirituality and culture. Enjoy the mesmerizing Ganga Aarti, take peaceful boat rides at sunrise, and explore the winding lanes filled with temples and ghats.",
+        "readMoreText": "Read More →"
+      }
+    ]
+  },
+  "specialOffer": {
+    "modalId": "offer-modal",
+    "triggerButtonId": "show-offer-button",
+    "tag": "LIMITED TIME OFFER",
+    "title": "Special Discount!",
+    "iconClass": "fa-solid fa-gift",
+    "closeIcon": "fa-solid fa-xmark",
+    "discount": "50% OFF",
+    "viewButton": "View Offer",
+    "description": "Get amazing deals on our premium products. Don't miss out on this exclusive offer!",
+    "validity": "Valid until December 31, 2024",
+    "buttons": [
+      {
+        "id": "now",
+        "text": "Claim Offer Now",
+        "type": "primary"
+      },
+      {
+        "id": "later",
+        "text": "May be later",
+        "type": "secondary"
+      }
+    ]
+  },
+  "popularDestinations": {
+    "heading": "Popular Destination Places",
+    "destinations": [
+      {
+        "id": "dest-1",
+        "name": "Manali",
+        "imgSrc": "/assets/img/manali.png",
+        "alt": "Snow-capped mountains in Manali",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-2",
+        "name": "Darjeeling",
+        "imgSrc": "/assets/img/darjeeling1.png",
+        "alt": "Tea gardens in Darjeeling",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-3",
+        "name": "Kashmir",
+        "imgSrc": "/assets/img/kashmir1.png",
+        "alt": "Dal Lake in Kashmir",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-4",
+        "name": "Kedarnath",
+        "imgSrc": "/assets/img/kedarnath.png",
+        "alt": "Kedarnath Temple",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-5",
+        "name": "Puri",
+        "imgSrc": "/assets/img/puri.png",
+        "alt": "Jagannath Temple in Puri",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-6",
+        "name": "Kerala",
+        "imgSrc": "/assets/img/kerala1.png",
+        "alt": "Backwaters of Kerala",
+        "href": "place.html"
+      },
+      {
+        "id": "dest-7",
+        "name": "Kullu",
+        "imgSrc": "/assets/img/kullu.png",
+        "alt": "Kullu Valley",
+        "href": "place.html"
+      }
+    ]
+  },
+  "facts": {
+    "heading": "Did You Know?",
+    "factList": [
+      {
+        "id": "fact-1",
+        "href": "fri-details.html",
+        "imgSrc": "/assets/img/FRI.png",
+        "alt": "Forest Research Institute",
+        "description": "The iconic Forest Research Institute has been featured in several blockbuster movies."
+      },
+      {
+        "id": "fact-2",
+        "href": "robbers-cave-details.html",
+        "imgSrc": "/assets/img/Robber's Cave.png",
+        "alt": "Robber's Cave",
+        "description": "Robber's Cave is a natural river cave once used as a hideout during the British Raj."
+      },
+      {
+        "id": "fact-3",
+        "href": "schools-details.html",
+        "imgSrc": "/assets/img/schools.png",
+        "alt": "School Icon",
+        "description": "Dehradun is known as the 'School Capital of India' due to its many prestigious schools."
+      },
+      {
+        "id": "fact-4",
+        "href": "sahastradhara-details.html",
+        "imgSrc": "/assets/img/sahastradhara.png",
+        "alt": "Sahastradhara",
+        "description": "Sahastradhara's sulphur-rich water is believed to have medicinal healing properties."
+      },
+      {
+        "id": "fact-5",
+        "href": "history-details.html",
+        "imgSrc": "/assets/img/doon_valley.png",
+        "alt": "Doon Valley",
+        "description": "The name 'Dehradun' comes from 'Dera' (camp) and 'Doon' (valley)."
+      },
+      {
+        "id": "fact-6",
+        "href": "clock-tower-details.html",
+        "imgSrc": "/assets/img/clocktower.png",
+        "alt": "Ghanta Ghar Clock Tower",
+        "description": "Did you know Dehradun's iconic Clock Tower (Ghanta Ghar) has the names of several prominent freedom fighters inscribed on it and its foundation stone was laid by Sarojini Naidu in 1948?"
+      },
+      {
+        "id": "fact-7",
+        "href": "market-details.html",
+        "imgSrc": "/assets/img/Paltanbazar.png",
+        "alt": "Paltan Bazaar",
+        "description": "Did you know the city's famous market, Paltan Bazaar, gets its name from the British era 'paltans' (platoons) of soldiers who would shop there?"
+      },
+      {
+        "id": "fact-8",
+        "href": "rivers-details.html",
+        "imgSrc": "/assets/img/gangayamuna.png",
+        "alt": "Ganga and Yamuna rivers",
+        "description": "Did you know the city is flanked by two of India's most sacred rivers, the Ganga and the Yamuna?"
+      },
+      {
+        "id": "fact-9",
+        "href": "mythology-details.html",
+        "imgSrc": "/assets/img/dronacharya.png",
+        "alt": "Guru Dronacharya",
+        "description": "According to mythology, Dehradun was 'Dronanagari', the home of Guru Dronacharya from the Mahabharata."
+      },
+      {
+        "id": "fact-10",
+        "href": "park-details.html",
+        "imgSrc": "/assets/img/rajajin.png",
+        "alt": "Rajaji National Park",
+        "description": "Did you know the city is a gateway to Rajaji National Park? The dense Sal forests on the outskirts of Dehradun are part of the park's buffer zone and are a critical elephant corridor."
+      },
+      {
+        "id": "fact-11",
+        "href": "capital-details.html",
+        "imgSrc": "/assets/img/ukvidhan.png",
+        "alt": "Uttarakhand Vidhan Sabha",
+        "description": "Did you know when the state of Uttarakhand was formed in November 2000, Dehradun was declared its interim, not permanent, capital? It continues to hold this status today."
+      },
+      {
+        "id": "fact-12",
+        "href": "temple-details.html",
+        "imgSrc": "/assets/img/buddhatemple.png",
+        "alt": "Mindrolling Monastery",
+        "description": "Did you know Dehradun is home to one of the world's largest Buddhist stupas at the Mindrolling Monastery?"
+      }
+    ]
+  },
+  "footer": {
+    "logo": {
+      "src": "/assets/img/Logo.png",
+      "alt": "logo",
+      "href": "index.html"
+    },
+    "tagline": "Your perfect stay, just a click away.",
+    "columns": [
+      {
+        "heading": "Discover",
+        "links": [
+          {
+            "text": "Travel Article",
+            "href": "#"
+          },
+          {
+            "text": "Book Rooms",
+            "href": "#"
+          },
+          {
+            "text": "Find Resturant",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "heading": "Terms & Setting",
+        "links": [
+          {
+            "text": "Terms & Condition",
+            "href": "#"
+          },
+          {
+            "text": "Policies",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "heading": "About",
+        "links": [
+          {
+            "text": "About us",
+            "href": "Aboutus.html"
+          },
+          {
+            "text": "How to Book",
+            "href": "#"
+          },
+          {
+            "text": "Contact us",
+            "href": "#"
+          }
+        ]
+      }
+    ],
+    "socialIcons": [
+      {
+        "name": "facebook",
+        "class": "fa-brands fa-facebook",
+        "href": "#"
+      },
+      {
+        "name": "google",
+        "class": "fa-brands fa-google",
+        "href": "#"
+      },
+      {
+        "name": "apple",
+        "class": "fa-brands fa-apple",
+        "href": "#"
+      }
+    ],
+    "copyright": {
+      "text": "Gethotels. All rights reserved.",
+      "year": 2025
+    }
+  }
+}

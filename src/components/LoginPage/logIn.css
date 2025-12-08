@@ -1,0 +1,354 @@
+/* Enhanced login styles - logIn.enhanced.css
+   - Modern, clean card (Glassmorphism)
+   - Two-column layout with Hero Section
+   - Accessible sizes, premium focus states
+   - Responsive layout
+   - Uses CSS variables for easy theming
+*/
+:root {
+  --bg-1: linear-gradient(
+    135deg,
+    #f0f4f8 0%,
+    #e0e7f1 100%
+  ); /* Lighter, more subtle background */
+  --accent: #4c46d3; /* primary - deep indigo/purple */
+  --accent-2: #ff7f50; /* secondary - coral */
+  --muted: #6b7280;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --glass: rgba(255, 255, 255, 0.8);
+  --radius: 18px; /* Slightly larger radius */
+  --shadow: 0 8px 25px rgba(12, 22, 52, 0.06);
+  --shadow-strong: 0 20px 60px rgba(12, 22, 52, 0.15); /* Stronger lift-off effect */
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* page layout */
+body.login-page-active {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centers the whole container */
+  background-image: var(--bg-1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.login-container {
+  width: 100%;
+  max-width: 1100px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 440px; /* Two-column: hero (1fr) and form (440px) */
+  gap: 40px;
+  align-items: center;
+}
+/* left hero */
+.login-hero {
+  padding: 48px;
+}
+.login-hero h2 {
+  font-size: 2.2rem; /* Larger, more impactful heading */
+  margin-bottom: 0.75rem;
+  color: #1f2937;
+  font-weight: 800; /* Bolder */
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+.login-hero p {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 1.05rem;
+  max-width: 450px;
+}
+.login-illustration {
+  margin-top: 36px;
+  width: 100%;
+  height: 300px; /* Taller illustration */
+  border-radius: var(--radius);
+  overflow: hidden;
+  /* Updated subtle background for the illustration */
+  background: linear-gradient(
+    160deg,
+    rgba(76, 70, 211, 0.04),
+    rgba(76, 70, 211, 0.1)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(76, 70, 211, 0.06);
+}
+/* card */
+.login-form-wrapper {
+  /* Enhanced Glassmorphism effect */
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 36px; /* Increased padding */
+  box-shadow: var(--shadow-strong);
+  border: 1px solid rgba(76, 70, 211, 0.08); /* More visible border */
+  backdrop-filter: blur(12px) saturate(1.1); /* Increased blur */
+  transition: transform 0.3s ease;
+}
+.login-form-wrapper:hover {
+  transform: translateY(-4px); /* Subtle hover lift */
+}
+.login-form {
+  max-width: 440px;
+  margin: 0 auto;
+}
+.login-form h1 {
+  font-size: 26px; /* Larger heading */
+  margin-bottom: 8px;
+  color: #0b1220;
+  font-weight: 700;
+}
+.login-form .subtitle {
+  color: var(--muted);
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+}
+/* --- AUTH TOGGLE STYLES (NEW) --- */
+.auth-toggle {
+  display: flex;
+  margin-bottom: 24px;
+  background: #f3f4f6;
+  padding: 6px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.toggle-btn {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  color: var(--muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+.toggle-btn i {
+  font-size: 16px;
+}
+.toggle-btn.active {
+  background: #fff;
+  color: var(--accent);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 20px; /* Increased margin */
+}
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #1f2937;
+  margin-bottom: 6px;
+  font-weight: 700; /* Bolder label */
+}
+.form-group input {
+  width: 100%;
+  padding: 14px 16px; /* Larger padding */
+  border-radius: 12px; /* Slightly more rounded */
+  border: 1px solid #e5e7eb; /* Lighter default border */
+  background: #fff;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+.form-group input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(76, 70, 211, 0.15); /* More visible focus ring */
+}
+.password-wrapper {
+  position: relative;
+}
+.password-wrapper i {
+  position: absolute;
+  right: 16px; /* Adjusted icon position */
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+.password-wrapper i:hover {
+  color: var(--accent);
+}
+
+.error-message {
+  color: #ef4444; /* Brighter error color */
+  font-size: 13px;
+  margin-top: 6px;
+  font-style: italic;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px; /* Increased margin */
+}
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4b5563; /* Darker text for readability */
+}
+.remember-me input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent); /* Color the checkbox */
+}
+.forgot-password {
+  color: var(--accent); /* Use accent color for link */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+.forgot-password:hover {
+  color: var(--accent-2);
+  text-decoration: underline;
+}
+/* buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 14px 18px; /* Larger button */
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.btn-primary {
+  /* Updated gradient */
+  background: linear-gradient(90deg, var(--accent), #7a76ff);
+  color: white;
+  box-shadow: 0 10px 30px rgba(76, 70, 211, 0.25); /* Stronger shadow */
+  width: 100%;
+  transition: all 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-3px); /* More noticeable lift */
+  box-shadow: 0 15px 45px rgba(76, 70, 211, 0.35);
+}
+/* social buttons */
+.social-login {
+  display: flex;
+  gap: 12px; /* Increased gap */
+  flex-wrap: wrap;
+}
+.btn-social {
+  flex: 1 1 calc(50% - 6px);
+  background: #f9fafb; /* Light background */
+  border: 1px solid #e5e7eb;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+.btn-social i {
+  font-size: 18px; /* Larger icon */
+}
+.btn-social:hover {
+  background: #fff;
+  border-color: var(--accent);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+/* divider */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #9ca3af;
+  font-size: 13px;
+  margin: 30px 0; /* Increased margin */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb; /* Solid, lighter line */
+}
+/* footer links */
+.signup-link {
+  color: var(--muted);
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+.link-span {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 700;
+  transition: color 0.15s ease;
+}
+.link-span:hover {
+  color: var(--accent-2);
+}
+.admin-signup-link {
+  color: var(--muted);
+  text-align: center;
+  margin-top: 8px;
+  font-size: 13px;
+}
+/* responsive */
+@media (max-width: 980px) {
+  .login-container {
+    grid-template-columns: 1fr;
+    max-width: 880px;
+    padding: 20px;
+  }
+  .login-illustration {
+    height: 220px; 
+  }
+  .login-hero {
+    padding: 20px 0;
+    text-align: center;
+  }
+  .login-hero h2 {
+    font-size: 1.8rem;
+  }
+  .login-hero p {
+    max-width: 100%;
+  }
+}
+@media (max-width: 560px) {
+  .login-illustration {
+    display: none;
+  }
+  .login-form-wrapper {
+    padding: 24px;
+  }
+  .login-form h1 {
+    font-size: 22px;
+  }
+}
+button:focus,
+a:focus,
+input:focus {
+  outline: none; 
+  box-shadow: 0 0 0 3px rgba(76, 70, 211, 0.15); 
+  outline-offset: 0px; 
+}

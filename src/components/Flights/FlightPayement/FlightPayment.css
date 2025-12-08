@@ -1,0 +1,178 @@
+
+
+ .flight-wrapper {
+  background-color: var(--light-gray);
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px 0;
+} 
+
+.flight-pay-body-container {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.payment-card {
+  background-color: var(--white);
+  padding: 30px 35px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+  border: 1px solid var(--border-color);
+}
+
+.payment-card:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-5px);
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card-header h1 {
+  font-family: var(--font-serif);
+  color: var(--text-dark);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+#card-header p {
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.payment-methods {
+  display: flex;
+  background-color: var(--light-gray);
+  border-radius: 10px;
+  padding: 5px;
+  margin-bottom: 30px;
+  border: 1px solid var(--border-color);
+}
+
+.method-option {
+  flex: 1;
+}
+
+.method-option input[type="radio"] {
+  display: none;
+}
+
+.method-label {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.method-option input[type="radio"]:checked + .method-label {
+  background-color: var(--primary-color);
+  color: var(--white);
+  box-shadow: 0 4px 10px rgba(0, 119, 182, 0.2);
+}
+/* 
+.form-group {
+  margin-bottom: 20px;
+} */
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  color: var(--text-dark);
+  transition: var(--transition);
+}
+
+.form-group input::placeholder {
+  color: #adb5bd;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.15);
+}
+
+.form-group input.invalid {
+  border-color: var(--error-color);
+}
+
+.form-group .error-message {
+  color: var(--error-color);
+  font-size: 0.875em;
+  margin-top: 5px;
+  min-height: 1em;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.upi-info {
+  text-align: center;
+  color: var(--text-light);
+  margin: 20px 0;
+  font-size: 0.9rem;
+}
+
+.upi-apps {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.upi-apps img {
+  height: 35px;
+  width: auto;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.upi-apps img:hover {
+  transform: scale(1.1);
+}
+
+.pay-button {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 10px;
+}
+
+.pay-button:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(2, 62, 138, 0.2);
+}

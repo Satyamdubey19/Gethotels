@@ -1,0 +1,155 @@
+/* ==========================================================
+   COMMON SEARCH SECTION STYLES
+   Used globally on all pages (Hotels, Brands, Flights, etc.)
+   ========================================================== */
+
+.search-section {
+  position: relative;
+  display: flex;
+  justify-content: center; /* centers form horizontally */
+  align-items: center; /* centers form vertically (optional for hero area) */
+  width: 100%;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 2rem 2.5rem;
+  margin: 3rem auto;
+  max-width: 960px;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.search-section:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Search Form Layout ---------- */
+.search-section form,
+.search-form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
+  gap: 1.25rem;
+  align-items: end;
+}
+
+.search-form input[type="text"],
+.search-form input[type="date"] {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background-color: var(--white);
+  color: var(--text-dark);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.2);
+}
+
+/* ---------- Search Button ---------- */
+.search-btn,
+button[type="submit"] {
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  height: 100%;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.search-btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ---------- Label Styling (Optional) ---------- */
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.3rem;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 900px) {
+  .search-section {
+    padding: 1.5rem;
+    margin: 2rem auto;
+  }
+
+  .search-section form {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .search-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-section {
+    margin: 1.5rem auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .search-section form {
+    grid-template-columns: 1fr;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+}
+
+.date-picker-group .react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-dark);
+  background-color: var(--white);
+  cursor: pointer;
+}
+
+.react-datepicker__input-container input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.2);
+}
+
+.search-section.full-width-content{
+  max-width: none;
+  width: 92%;
+}
+.search-section.full-width-content h3{
+  font-size: 1.8rem;
+}
+
+
+.search-form.detail-page-search-form{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgb(235, 233, 233);
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+
